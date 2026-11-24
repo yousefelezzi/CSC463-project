@@ -1,1 +1,99 @@
-# CSC463-project
+# Water use and scarcity
+
+**Guiding question: Which sectors and regions are most at risk of water stress?**
+
+This branch contains Phase 1: raw data, profiles, a reproducible Python cleaning script, a cleaning log, before/after evidence, and clean CSV/JSON files. Later phases will load the outputs into PostgreSQL and MongoDB and build a Power BI dashboard.
+
+## Reproduce Phase 1
+
+Use Python 3.10 or newer. From the repository root:
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe cleaning/clean.py
+.\.venv\Scripts\python.exe -m unittest discover -s tests -v
+```
+
+On macOS/Linux, use `.venv/bin/python` instead. No database, credentials, network access or Jupyter installation is needed to clean the bundled snapshot. Validation used Python 3.12 and pandas 3.0.1.
+
+The script regenerates `data/clean/` and `cleaning/reports/` without modifying `data/raw/`. Optional `--raw-dir`, `--output-dir`, and `--reports-dir` arguments accept other paths. Conflicting observation keys stop the run for investigation.
+
+## Sources and acquisition
+
+The raw files were supplied in the local `water-project.zip` archive and copied without changing their contents. macOS `.DS_Store` and `__MACOSX` files are excluded. The original download time was not recorded. World Bank CSV headers give an update date of **2026-11-11**, which is not a claimed acquisition date. `cleaning/reports/raw_manifest.json` records source file SHA-256 hashes and sizes.
+
+| Source | Content | Reference |
+| --- | --- | --- |
+| UN Statistics SDG API | 20,016 water stress observations, 2000–2023, with nested dimensions, attributes and footnotes | [Series endpoint](https://unstats.un.org/SDGAPI/v1/sdg/Series/Data?seriesCode=ER_H2O_STRESS&page=1&pageSize=1000) |
+| UN SDG code lists | Activity, reporting type, unit and observation code descriptions | `data/raw/sdg_642_codelists.json`, saved with the source response |
+| World Bank WDI | Eight country-by-year CSV exports, plus country/indicator metadata | [World Development Indicators](https://databank.worldbank.org/source/world-development-indicators) |
+| World Bank country API | Country names, regions, incomes and capital coordinates | [Country endpoint](https://api.worldbank.org/v2/country?format=json&per_page=400) |
+
+`cleaning/original_acquisition.py` preserves the supplied UN/country download script as provenance. It requires `requests`, uses paths relative to the current directory, and overwrites matching JSON files. Do not rerun it against the bundled snapshot. It does not download the eight WDI exports. To refresh those, download each indicator's CSV export from World Bank into a **new** raw directory following the existing folder structure, then use `--raw-dir`. A refreshed source release may change results.
+
+The **20,016 actual UN records alone** exceed the 10,000-record requirement. Wide WDI rows and reshaped year cells are counted separately; missing year cells are not claimed as observations. These are two distribution sources, but water indicators may share FAO/AQUASTAT origins and are not independent measurements.
+
+## Deliverables
+
+| Location | Contents |
+| --- | --- |
+| `data/raw/` | Original UN JSON, World Bank CSVs and source metadata |
+| `cleaning/clean.py` | Reproducible cleaning script |
+| `cleaning/reports/report.md` | Generated results and before/after summary tables |
+| `cleaning/reports/data_profile.csv` | Raw/clean row counts, column types, missing percentages, duplicates, numeric ranges, means and medians |
+| `cleaning/reports/cleaning_log.csv` | Issue, action, rows affected and justification, including checks with zero affected rows |
+| `cleaning/reports/before_after.csv` | Evidence for aggregate separation, country names, year types, missing/invalid values, duplicates and outlier flags |
+| `cleaning/reports/summary.json` | Dataset totals and coverage |
+| `tests/test_cleaning.py` | Edge cases, source preservation, reproducibility and output integrity checks |
+
+## Cleaning decisions
+
+1. Read WDI files after their four metadata lines, remove trailing empty columns, and reshape year columns into integer-year records. Keep the full 1960–2025 coverage and match years exactly.
+2. Exclude WDI aggregates using the country API's `region.id == "NA"` flag. **`"NA"` is a metadata code here, not a null.** Separate UN group totals using reviewed geographic codes. UN reporting type `G` also occurs on country records and must not be used to filter aggregates.
+3. Map country names through exact matches and explicit aliases. Preserve source names and export the crosswalk. French Guiana (`GUF`) and Réunion (`REU`) have no WB metadata in this snapshot; retain them with unavailable region/income/coordinate fields. No fuzzy country matching is used.
+4. Keep missing measurements null with `missing` status. Do not interpolate, forward-fill or substitute zero. There are 49,585 missing WDI country-year cells in this snapshot.
+5. Mark negative, nonfinite and unparseable measurements invalid. Sector **withdrawal shares** must lie between 0 and 100. The 31 out-of-range shares become null in the analytic value column, with `raw_value` preserved and status `invalid`. Water stress is a withdrawal/resources ratio; stress values above 100 are retained.
+6. Remove exact duplicate rows. Fail on duplicate observation keys with conflicting content rather than averaging or picking a winner.
+7. Flag statistical extremes outside 1.5 IQR within each WDI indicator or UN activity/reporting type, retaining valid values. This flags review candidates across global distributions, not proven errors or official risk categories.
+8. Preserve UN dimensions, attributes, source attribution and footnotes in nested JSON. Decode activities using the supplied code list. Percentages remain percentage points (`25` means 25%, not `0.25`). Source units are preserved.
+
+## Clean data dictionary
+
+| File in `data/clean/` | Grain / key | Main fields |
+| --- | --- | --- |
+| `countries.csv` | One country/economy/territory; `country_code` | Canonical name, ISO2, region, income, capital coordinates and metadata source. Country keys follow WB economy codes, including any WB-specific codes. Coordinates locate capitals, not national centroids. |
+| `world_bank_observations.csv` | `country_code, year, indicator_code` | Source/canonical names, `raw_value`, numeric `value`, `value_status` (`observed`, `missing`, `invalid`), unit, IQR flag and source file |
+| `country_year.csv` | `country_code, year` | Eight indicator values, canonical name, region and income. Use long observations for quality status and provenance. |
+| `un_water_stress.csv` | `un_area_code, year, activity_code, reporting_type` | Country key, integer year, activity label, stress value, raw value, quality status, IQR flag and encoded nested fields |
+| `un_water_stress.json` | Same UN observation grain | Actual nested `attributes`, `dimensions`, `footnotes` for MongoDB; unavailable values use JSON null |
+| `un_aggregates.csv` | Aggregate area/year/activity/reporting type | Separated source aggregate observations. `raw_value` remains source text; this is an audit export rather than a country fact table. |
+| `country_crosswalk.csv` | UN geographic area code | UN name, country code/name where applicable, area type and mapping method |
+
+UN `TOTAL` overlaps sector activities. Never sum it alongside its components. UN sector stress and WDI sector withdrawal shares have different denominators and remain distinct measures. Source values are not rescaled to force sectors to sum to 100. Do not combine WB and UN stress records as independent measurements.
+
+| WDI indicator | Panel column | Unit |
+| --- | --- | --- |
+| `AG.LND.PRCP.MM` | `precipitation_mm_per_year` | mm/year |
+| `ER.H2O.FWAG.ZS` | `agriculture_withdrawal_pct` | percent of withdrawals |
+| `ER.H2O.FWDM.ZS` | `domestic_withdrawal_pct` | percent of withdrawals |
+| `ER.H2O.FWIN.ZS` | `industry_withdrawal_pct` | percent of withdrawals |
+| `ER.H2O.FWST.ZS` | `water_stress_pct` | percent of available freshwater |
+| `ER.H2O.FWTL.K3` | `withdrawal_billion_m3` | billion m³/year |
+| `ER.H2O.INTR.PC` | `renewable_water_m3_per_capita` | m³/person/year |
+| `SP.POP.TOTL` | `population` | people |
+
+## Analysis scope and limitations
+
+The outputs support country and sector comparisons in matched years and regional analysis. Sparse coverage, modeled/estimated observations, changing definitions and repeated annual values limit trend interpretation. Preserve UN attributes when interpreting results. Country metadata describes the supplied snapshot, not historical region/income membership. Precipitation coverage needs review before interpreting annual changes. Cleaning alone does not establish causal sustainability recommendations.
+
+Questions for later phases:
+
+- Which countries have the highest total water stress in the same reporting year?
+- Which sectors contribute most to stress in those countries?
+- How do stress patterns vary by region and renewable water availability?
+- Where do missing years or invalid shares limit comparison?
+
+## Assistance disclosure
+
+Codex AI assisted with implementing and documenting the Phase 1 pipeline and validation tests. Team members should review the code, explain the cleaning choices, and record their actual contributions before submission. No team membership or signatures are fabricated.

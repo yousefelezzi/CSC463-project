@@ -1,0 +1,220 @@
+country_code,country_name,iso2_code,region,income_level,capital_city,longitude,latitude,metadata_source
+ABW,Aruba,AW,Latin America & Caribbean,High income,Oranjestad,-70.0167,12.5167,World Bank
+AFG,Afghanistan,AF,"Middle East, North Africa, Afghanistan & Pakistan",Low income,Kabul,69.1761,34.5228,World Bank
+AGO,Angola,AO,Sub-Saharan Africa,Lower middle income,Luanda,13.242,-8.81155,World Bank
+ALB,Albania,AL,Europe & Central Asia,Upper middle income,Tirane,19.8172,41.3317,World Bank
+AND,Andorra,AD,Europe & Central Asia,High income,Andorra la Vella,1.5218,42.5075,World Bank
+ARE,United Arab Emirates,AE,"Middle East, North Africa, Afghanistan & Pakistan",High income,Abu Dhabi,54.3705,24.4764,World Bank
+ARG,Argentina,AR,Latin America & Caribbean,Upper middle income,Buenos Aires,-58.4173,-34.6118,World Bank
+ARM,Armenia,AM,Europe & Central Asia,Upper middle income,Yerevan,44.509,40.1596,World Bank
+ASM,American Samoa,AS,East Asia & Pacific,High income,Pago Pago,-170.691,-14.2846,World Bank
+ATG,Antigua and Barbuda,AG,Latin America & Caribbean,High income,Saint John's,-61.8456,17.1175,World Bank
+AUS,Australia,AU,East Asia & Pacific,High income,Canberra,149.129,-35.282,World Bank
+AUT,Austria,AT,Europe & Central Asia,High income,Vienna,16.3798,48.2201,World Bank
+AZE,Azerbaijan,AZ,Europe & Central Asia,Upper middle income,Baku,49.8932,40.3834,World Bank
+BDI,Burundi,BI,Sub-Saharan Africa,Low income,Bujumbura,29.3639,-3.3784,World Bank
+BEL,Belgium,BE,Europe & Central Asia,High income,Brussels,4.36761,50.8371,World Bank
+BEN,Benin,BJ,Sub-Saharan Africa,Lower middle income,Porto-Novo,2.6323,6.4779,World Bank
+BFA,Burkina Faso,BF,Sub-Saharan Africa,Low income,Ouagadougou,-1.53395,12.3605,World Bank
+BGD,Bangladesh,BD,South Asia,Lower middle income,Dhaka,90.4113,23.7055,World Bank
+BGR,Bulgaria,BG,Europe & Central Asia,High income,Sofia,23.3238,42.7105,World Bank
+BHR,Bahrain,BH,"Middle East, North Africa, Afghanistan & Pakistan",High income,Manama,50.5354,26.1921,World Bank
+BHS,"Bahamas, The",BS,Latin America & Caribbean,High income,Nassau,-77.339,25.0661,World Bank
+BIH,Bosnia and Herzegovina,BA,Europe & Central Asia,Upper middle income,Sarajevo,18.4214,43.8607,World Bank
+BLR,Belarus,BY,Europe & Central Asia,Upper middle income,Minsk,27.5766,53.9678,World Bank
+BLZ,Belize,BZ,Latin America & Caribbean,Upper middle income,Belmopan,-88.7713,17.2534,World Bank
+BMU,Bermuda,BM,North America,High income,Hamilton,-64.706,32.3293,World Bank
+BOL,Bolivia,BO,Latin America & Caribbean,Lower middle income,La Paz,-66.1936,-13.9908,World Bank
+BRA,Brazil,BR,Latin America & Caribbean,Upper middle income,Brasilia,-47.9292,-15.7801,World Bank
+BRB,Barbados,BB,Latin America & Caribbean,High income,Bridgetown,-59.6105,13.0935,World Bank
+BRN,Brunei Darussalam,BN,East Asia & Pacific,High income,Bandar Seri Begawan,114.946,4.94199,World Bank
+BTN,Bhutan,BT,South Asia,Lower middle income,Thimphu,89.6177,27.5768,World Bank
+BWA,Botswana,BW,Sub-Saharan Africa,Upper middle income,Gaborone,25.9201,-24.6544,World Bank
+CAF,Central African Republic,CF,Sub-Saharan Africa,Low income,Bangui,21.6407,5.63056,World Bank
+CAN,Canada,CA,North America,High income,Ottawa,-75.6919,45.4215,World Bank
+CHE,Switzerland,CH,Europe & Central Asia,High income,Bern,7.44821,46.948,World Bank
+CHI,Channel Islands,JG,Europe & Central Asia,High income,,,,World Bank
+CHL,Chile,CL,Latin America & Caribbean,High income,Santiago,-70.6475,-33.475,World Bank
+CHN,China,CN,East Asia & Pacific,Upper middle income,Beijing,116.286,40.0495,World Bank
+CIV,Cote d'Ivoire,CI,Sub-Saharan Africa,Lower middle income,Yamoussoukro,-4.0305,5.332,World Bank
+CMR,Cameroon,CM,Sub-Saharan Africa,Lower middle income,Yaounde,11.5174,3.8721,World Bank
+COD,"Congo, Dem. Rep.",CD,Sub-Saharan Africa,Low income,Kinshasa,15.3222,-4.325,World Bank
+COG,"Congo, Rep.",CG,Sub-Saharan Africa,Lower middle income,Brazzaville,15.2662,-4.2767,World Bank
+COL,Colombia,CO,Latin America & Caribbean,Upper middle income,Bogota,-74.082,4.60987,World Bank
+COM,Comoros,KM,Sub-Saharan Africa,Lower middle income,Moroni,43.2418,-11.6986,World Bank
+CPV,Cabo Verde,CV,Sub-Saharan Africa,Upper middle income,Praia,-23.5087,14.9218,World Bank
+CRI,Costa Rica,CR,Latin America & Caribbean,High income,San Jose,-84.0089,9.63701,World Bank
+CUB,Cuba,CU,Latin America & Caribbean,Upper middle income,Havana,-82.3667,23.1333,World Bank
+CUW,Curacao,CW,Latin America & Caribbean,High income,Willemstad,,,World Bank
+CYM,Cayman Islands,KY,Latin America & Caribbean,High income,George Town,-81.3857,19.3022,World Bank
+CYP,Cyprus,CY,Europe & Central Asia,High income,Nicosia,33.3736,35.1676,World Bank
+CZE,Czechia,CZ,Europe & Central Asia,High income,Prague,14.4205,50.0878,World Bank
+DEU,Germany,DE,Europe & Central Asia,High income,Berlin,13.4115,52.5235,World Bank
+DJI,Djibouti,DJ,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,Djibouti,43.1425,11.5806,World Bank
+DMA,Dominica,DM,Latin America & Caribbean,Upper middle income,Roseau,-61.39,15.2976,World Bank
+DNK,Denmark,DK,Europe & Central Asia,High income,Copenhagen,12.5681,55.6763,World Bank
+DOM,Dominican Republic,DO,Latin America & Caribbean,Upper middle income,Santo Domingo,-69.8908,18.479,World Bank
+DZA,Algeria,DZ,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,Algiers,3.05097,36.7397,World Bank
+ECU,Ecuador,EC,Latin America & Caribbean,Upper middle income,Quito,-78.5243,-0.229498,World Bank
+EGY,"Egypt, Arab Rep.",EG,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,Cairo,31.2461,30.0982,World Bank
+ERI,Eritrea,ER,Sub-Saharan Africa,Low income,Asmara,38.9183,15.3315,World Bank
+ESP,Spain,ES,Europe & Central Asia,High income,Madrid,-3.70327,40.4167,World Bank
+EST,Estonia,EE,Europe & Central Asia,High income,Tallinn,24.7586,59.4392,World Bank
+ETH,Ethiopia,ET,Sub-Saharan Africa,Low income,Addis Ababa,38.7468,9.02274,World Bank
+FIN,Finland,FI,Europe & Central Asia,High income,Helsinki,24.9525,60.1608,World Bank
+FJI,Fiji,FJ,East Asia & Pacific,Upper middle income,Suva,178.399,-18.1149,World Bank
+FRA,France,FR,Europe & Central Asia,High income,Paris,2.35097,48.8566,World Bank
+FRO,Faroe Islands,FO,Europe & Central Asia,High income,Torshavn,-6.91181,61.8926,World Bank
+FSM,"Micronesia, Fed. Sts.",FM,East Asia & Pacific,Upper middle income,Palikir,158.185,6.91771,World Bank
+GAB,Gabon,GA,Sub-Saharan Africa,Upper middle income,Libreville,9.45162,0.38832,World Bank
+GBR,United Kingdom,GB,Europe & Central Asia,High income,London,-0.126236,51.5002,World Bank
+GEO,Georgia,GE,Europe & Central Asia,Upper middle income,Tbilisi,44.793,41.71,World Bank
+GHA,Ghana,GH,Sub-Saharan Africa,Lower middle income,Accra,-0.20795,5.57045,World Bank
+GIB,Gibraltar,GI,Europe & Central Asia,High income,,,,World Bank
+GIN,Guinea,GN,Sub-Saharan Africa,Lower middle income,Conakry,-13.7,9.51667,World Bank
+GMB,"Gambia, The",GM,Sub-Saharan Africa,Low income,Banjul,-16.5885,13.4495,World Bank
+GNB,Guinea-Bissau,GW,Sub-Saharan Africa,Low income,Bissau,-15.1804,11.8037,World Bank
+GNQ,Equatorial Guinea,GQ,Sub-Saharan Africa,Upper middle income,Malabo,8.7741,3.7523,World Bank
+GRC,Greece,GR,Europe & Central Asia,High income,Athens,23.7166,37.9792,World Bank
+GRD,Grenada,GD,Latin America & Caribbean,Upper middle income,Saint George's,-61.7449,12.0653,World Bank
+GRL,Greenland,GL,Europe & Central Asia,High income,Nuuk,-51.7214,64.1836,World Bank
+GTM,Guatemala,GT,Latin America & Caribbean,Upper middle income,Guatemala City,-90.5328,14.6248,World Bank
+GUF,French Guiana,,,,,,,UN SDG; WB metadata unavailable
+GUM,Guam,GU,East Asia & Pacific,High income,Agana,144.794,13.4443,World Bank
+GUY,Guyana,GY,Latin America & Caribbean,High income,Georgetown,-58.1548,6.80461,World Bank
+HKG,"Hong Kong SAR, China",HK,East Asia & Pacific,High income,,114.109,22.3964,World Bank
+HND,Honduras,HN,Latin America & Caribbean,Lower middle income,Tegucigalpa,-87.4667,15.1333,World Bank
+HRV,Croatia,HR,Europe & Central Asia,High income,Zagreb,15.9614,45.8069,World Bank
+HTI,Haiti,HT,Latin America & Caribbean,Lower middle income,Port-au-Prince,-72.3288,18.5392,World Bank
+HUN,Hungary,HU,Europe & Central Asia,High income,Budapest,19.0408,47.4984,World Bank
+IDN,Indonesia,ID,East Asia & Pacific,Upper middle income,Jakarta,106.83,-6.19752,World Bank
+IMN,Isle of Man,IM,Europe & Central Asia,High income,Douglas,-4.47928,54.1509,World Bank
+IND,India,IN,South Asia,Lower middle income,New Delhi,77.225,28.6353,World Bank
+IRL,Ireland,IE,Europe & Central Asia,High income,Dublin,-6.26749,53.3441,World Bank
+IRN,"Iran, Islamic Rep.",IR,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,Tehran,51.4447,35.6878,World Bank
+IRQ,Iraq,IQ,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,Baghdad,44.394,33.3302,World Bank
+ISL,Iceland,IS,Europe & Central Asia,High income,Reykjavik,-21.8952,64.1353,World Bank
+ISR,Israel,IL,"Middle East, North Africa, Afghanistan & Pakistan",High income,,35.2035,31.7717,World Bank
+ITA,Italy,IT,Europe & Central Asia,High income,Rome,12.4823,41.8955,World Bank
+JAM,Jamaica,JM,Latin America & Caribbean,Upper middle income,Kingston,-76.792,17.9927,World Bank
+JOR,Jordan,JO,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,Amman,35.9263,31.9497,World Bank
+JPN,Japan,JP,East Asia & Pacific,High income,Tokyo,139.77,35.67,World Bank
+KAZ,Kazakhstan,KZ,Europe & Central Asia,Upper middle income,Astana,71.4382,51.1879,World Bank
+KEN,Kenya,KE,Sub-Saharan Africa,Lower middle income,Nairobi,36.8126,-1.27975,World Bank
+KGZ,Kyrgyz Republic,KG,Europe & Central Asia,Lower middle income,Bishkek,74.6057,42.8851,World Bank
+KHM,Cambodia,KH,East Asia & Pacific,Lower middle income,Phnom Penh,104.874,11.5556,World Bank
+KIR,Kiribati,KI,East Asia & Pacific,Lower middle income,Tarawa,172.979,1.32905,World Bank
+KNA,St. Kitts and Nevis,KN,Latin America & Caribbean,High income,Basseterre,-62.7309,17.3,World Bank
+KOR,"Korea, Rep.",KR,East Asia & Pacific,High income,Seoul,126.957,37.5323,World Bank
+KWT,Kuwait,KW,"Middle East, North Africa, Afghanistan & Pakistan",High income,Kuwait City,47.9824,29.3721,World Bank
+LAO,Lao PDR,LA,East Asia & Pacific,Lower middle income,Vientiane,102.177,18.5826,World Bank
+LBN,Lebanon,LB,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,Beirut,35.5134,33.8872,World Bank
+LBR,Liberia,LR,Sub-Saharan Africa,Low income,Monrovia,-10.7957,6.30039,World Bank
+LBY,Libya,LY,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,Tripoli,13.1072,32.8578,World Bank
+LCA,St. Lucia,LC,Latin America & Caribbean,Upper middle income,Castries,-60.9832,14.0,World Bank
+LIE,Liechtenstein,LI,Europe & Central Asia,High income,Vaduz,9.52148,47.1411,World Bank
+LKA,Sri Lanka,LK,South Asia,Upper middle income,Colombo,79.8528,6.92148,World Bank
+LSO,Lesotho,LS,Sub-Saharan Africa,Lower middle income,Maseru,27.7167,-29.5208,World Bank
+LTU,Lithuania,LT,Europe & Central Asia,High income,Vilnius,25.2799,54.6896,World Bank
+LUX,Luxembourg,LU,Europe & Central Asia,High income,Luxembourg,6.1296,49.61,World Bank
+LVA,Latvia,LV,Europe & Central Asia,High income,Riga,24.1048,56.9465,World Bank
+MAC,"Macao SAR, China",MO,East Asia & Pacific,High income,,113.55,22.1667,World Bank
+MAF,St. Martin (French part),MF,Latin America & Caribbean,High income,Marigot,,,World Bank
+MAR,Morocco,MA,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,Rabat,-6.8704,33.9905,World Bank
+MCO,Monaco,MC,Europe & Central Asia,High income,Monaco,7.41891,43.7325,World Bank
+MDA,Moldova,MD,Europe & Central Asia,Upper middle income,Chisinau,28.8497,47.0167,World Bank
+MDG,Madagascar,MG,Sub-Saharan Africa,Low income,Antananarivo,45.7167,-20.4667,World Bank
+MDV,Maldives,MV,South Asia,Upper middle income,Male,73.5109,4.1742,World Bank
+MEX,Mexico,MX,Latin America & Caribbean,Upper middle income,Mexico City,-99.1276,19.427,World Bank
+MHL,Marshall Islands,MH,East Asia & Pacific,Upper middle income,Majuro,171.135,7.11046,World Bank
+MKD,North Macedonia,MK,Europe & Central Asia,Upper middle income,Skopje,21.4361,42.0024,World Bank
+MLI,Mali,ML,Sub-Saharan Africa,Low income,Bamako,-7.50034,13.5667,World Bank
+MLT,Malta,MT,"Middle East, North Africa, Afghanistan & Pakistan",High income,Valletta,14.5189,35.9042,World Bank
+MMR,Myanmar,MM,East Asia & Pacific,Lower middle income,Naypyidaw,95.9562,21.914,World Bank
+MNE,Montenegro,ME,Europe & Central Asia,Upper middle income,Podgorica,19.2595,42.4602,World Bank
+MNG,Mongolia,MN,East Asia & Pacific,Upper middle income,Ulaanbaatar,106.937,47.9129,World Bank
+MNP,Northern Mariana Islands,MP,East Asia & Pacific,High income,Saipan,145.765,15.1935,World Bank
+MOZ,Mozambique,MZ,Sub-Saharan Africa,Low income,Maputo,32.5713,-25.9664,World Bank
+MRT,Mauritania,MR,Sub-Saharan Africa,Lower middle income,Nouakchott,-15.9824,18.2367,World Bank
+MUS,Mauritius,MU,Sub-Saharan Africa,Upper middle income,Port Louis,57.4977,-20.1605,World Bank
+MWI,Malawi,MW,Sub-Saharan Africa,Low income,Lilongwe,33.7703,-13.9899,World Bank
+MYS,Malaysia,MY,East Asia & Pacific,Upper middle income,Kuala Lumpur,101.684,3.12433,World Bank
+NAM,Namibia,NA,Sub-Saharan Africa,Lower middle income,Windhoek,17.0931,-22.5648,World Bank
+NCL,New Caledonia,NC,East Asia & Pacific,High income,Noum'ea,166.464,-22.2677,World Bank
+NER,Niger,NE,Sub-Saharan Africa,Low income,Niamey,2.1073,13.514,World Bank
+NGA,Nigeria,NG,Sub-Saharan Africa,Lower middle income,Abuja,7.48906,9.05804,World Bank
+NIC,Nicaragua,NI,Latin America & Caribbean,Lower middle income,Managua,-86.2734,12.1475,World Bank
+NLD,Netherlands,NL,Europe & Central Asia,High income,Amsterdam,4.89095,52.3738,World Bank
+NOR,Norway,NO,Europe & Central Asia,High income,Oslo,10.7387,59.9138,World Bank
+NPL,Nepal,NP,South Asia,Lower middle income,Kathmandu,85.3157,27.6939,World Bank
+NRU,Naoero,NR,East Asia & Pacific,High income,Yaren District,166.920867,-0.5477,World Bank
+NZL,New Zealand,NZ,East Asia & Pacific,High income,Wellington,174.776,-41.2865,World Bank
+OMN,Oman,OM,"Middle East, North Africa, Afghanistan & Pakistan",High income,Muscat,58.5874,23.6105,World Bank
+PAK,Pakistan,PK,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,Islamabad,72.8,30.5167,World Bank
+PAN,Panama,PA,Latin America & Caribbean,High income,Panama City,-79.5188,8.99427,World Bank
+PER,Peru,PE,Latin America & Caribbean,Upper middle income,Lima,-77.0465,-12.0931,World Bank
+PHL,Philippines,PH,East Asia & Pacific,Upper middle income,Manila,121.035,14.5515,World Bank
+PLW,Palau,PW,East Asia & Pacific,High income,Koror,134.479,7.34194,World Bank
+PNG,Papua New Guinea,PG,East Asia & Pacific,Lower middle income,Port Moresby,147.194,-9.47357,World Bank
+POL,Poland,PL,Europe & Central Asia,High income,Warsaw,21.02,52.26,World Bank
+PRI,Puerto Rico (US),PR,Latin America & Caribbean,High income,San Juan,-66.0,18.23,World Bank
+PRK,"Korea, Dem. People's Rep.",KP,East Asia & Pacific,Low income,Pyongyang,125.754,39.0319,World Bank
+PRT,Portugal,PT,Europe & Central Asia,High income,Lisbon,-9.13552,38.7072,World Bank
+PRY,Paraguay,PY,Latin America & Caribbean,Upper middle income,Asuncion,-57.6362,-25.3005,World Bank
+PSE,West Bank and Gaza,PS,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,,,,World Bank
+PYF,French Polynesia,PF,East Asia & Pacific,High income,Papeete,-149.57,-17.535,World Bank
+QAT,Qatar,QA,"Middle East, North Africa, Afghanistan & Pakistan",High income,Doha,51.5082,25.2948,World Bank
+REU,Réunion,,,,,,,UN SDG; WB metadata unavailable
+ROU,Romania,RO,Europe & Central Asia,High income,Bucharest,26.0979,44.4479,World Bank
+RUS,Russian Federation,RU,Europe & Central Asia,High income,Moscow,37.6176,55.7558,World Bank
+RWA,Rwanda,RW,Sub-Saharan Africa,Low income,Kigali,30.0587,-1.95325,World Bank
+SAU,Saudi Arabia,SA,"Middle East, North Africa, Afghanistan & Pakistan",High income,Riyadh,46.6977,24.6748,World Bank
+SDN,Sudan,SD,Sub-Saharan Africa,Low income,Khartoum,32.5363,15.5932,World Bank
+SEN,Senegal,SN,Sub-Saharan Africa,Lower middle income,Dakar,-17.4734,14.7247,World Bank
+SGP,Singapore,SG,East Asia & Pacific,High income,Singapore,103.85,1.28941,World Bank
+SLB,Solomon Islands,SB,East Asia & Pacific,Lower middle income,Honiara,159.949,-9.42676,World Bank
+SLE,Sierra Leone,SL,Sub-Saharan Africa,Low income,Freetown,-13.2134,8.4821,World Bank
+SLV,El Salvador,SV,Latin America & Caribbean,Upper middle income,San Salvador,-89.2073,13.7034,World Bank
+SMR,San Marino,SM,Europe & Central Asia,High income,San Marino,12.4486,43.9322,World Bank
+SOM,"Somalia, Fed. Rep.",SO,Sub-Saharan Africa,Low income,Mogadishu,45.3254,2.07515,World Bank
+SRB,Serbia,RS,Europe & Central Asia,Upper middle income,Belgrade,20.4656,44.8024,World Bank
+SSD,South Sudan,SS,Sub-Saharan Africa,Low income,Juba,31.6,4.85,World Bank
+STP,Sao Tome and Principe,ST,Sub-Saharan Africa,Lower middle income,Sao Tome,6.6071,0.20618,World Bank
+SUR,Suriname,SR,Latin America & Caribbean,Upper middle income,Paramaribo,-55.1679,5.8232,World Bank
+SVK,Slovak Republic,SK,Europe & Central Asia,High income,Bratislava,17.1073,48.1484,World Bank
+SVN,Slovenia,SI,Europe & Central Asia,High income,Ljubljana,14.5044,46.0546,World Bank
+SWE,Sweden,SE,Europe & Central Asia,High income,Stockholm,18.0645,59.3327,World Bank
+SWZ,Eswatini,SZ,Sub-Saharan Africa,Lower middle income,Mbabane,31.4659,-26.5225,World Bank
+SXM,Sint Maarten (Dutch part),SX,Latin America & Caribbean,High income,Philipsburg,,,World Bank
+SYC,Seychelles,SC,Sub-Saharan Africa,High income,Victoria,55.4466,-4.6309,World Bank
+SYR,Syrian Arab Republic,SY,"Middle East, North Africa, Afghanistan & Pakistan",Low income,Damascus,36.3119,33.5146,World Bank
+TCA,Turks and Caicos Islands,TC,Latin America & Caribbean,High income,Grand Turk,-71.141389,21.4602778,World Bank
+TCD,Chad,TD,Sub-Saharan Africa,Low income,N'Djamena,15.0445,12.1048,World Bank
+TGO,Togo,TG,Sub-Saharan Africa,Lower middle income,Lome,1.2255,6.1228,World Bank
+THA,Thailand,TH,East Asia & Pacific,Upper middle income,Bangkok,100.521,13.7308,World Bank
+TJK,Tajikistan,TJ,Europe & Central Asia,Lower middle income,Dushanbe,68.7864,38.5878,World Bank
+TKM,Turkmenistan,TM,Europe & Central Asia,Upper middle income,Ashgabat,58.3794,37.9509,World Bank
+TLS,Timor-Leste,TL,East Asia & Pacific,Lower middle income,Dili,125.567,-8.56667,World Bank
+TON,Tonga,TO,East Asia & Pacific,Upper middle income,Nuku'alofa,-175.216,-21.136,World Bank
+TTO,Trinidad and Tobago,TT,Latin America & Caribbean,High income,Port-of-Spain,-61.4789,10.6596,World Bank
+TUN,Tunisia,TN,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,Tunis,10.21,36.7899,World Bank
+TUR,Turkiye,TR,Europe & Central Asia,Upper middle income,Ankara,32.3606,39.7153,World Bank
+TUV,Tuvalu,TV,East Asia & Pacific,Upper middle income,Funafuti,179.089567,-8.6314877,World Bank
+TZA,Tanzania,TZ,Sub-Saharan Africa,Lower middle income,Dodoma,35.7382,-6.17486,World Bank
+UGA,Uganda,UG,Sub-Saharan Africa,Low income,Kampala,32.5729,0.314269,World Bank
+UKR,Ukraine,UA,Europe & Central Asia,Upper middle income,Kiev,30.5038,50.4536,World Bank
+URY,Uruguay,UY,Latin America & Caribbean,High income,Montevideo,-56.0675,-34.8941,World Bank
+USA,United States,US,North America,High income,Washington D.C.,-77.032,38.8895,World Bank
+UZB,Uzbekistan,UZ,Europe & Central Asia,Lower middle income,Tashkent,69.269,41.3052,World Bank
+VCT,St. Vincent and the Grenadines,VC,Latin America & Caribbean,Upper middle income,Kingstown,-61.2653,13.2035,World Bank
+VEN,"Venezuela, RB",VE,Latin America & Caribbean,Lower middle income,Caracas,-69.8371,9.08165,World Bank
+VGB,British Virgin Islands,VG,Latin America & Caribbean,High income,Road Town,-64.623056,18.431389,World Bank
+VIR,Virgin Islands (U.S.),VI,Latin America & Caribbean,High income,Charlotte Amalie,-64.8963,18.3358,World Bank
+VNM,Viet Nam,VN,East Asia & Pacific,Upper middle income,Hanoi,105.825,21.0069,World Bank
+VUT,Vanuatu,VU,East Asia & Pacific,Lower middle income,Port-Vila,168.321,-17.7404,World Bank
+WSM,Samoa,WS,East Asia & Pacific,Upper middle income,Apia,-171.752,-13.8314,World Bank
+XKX,Kosovo,XK,Europe & Central Asia,Upper middle income,Pristina,20.926,42.565,World Bank
+YEM,"Yemen, Rep.",YE,"Middle East, North Africa, Afghanistan & Pakistan",Low income,Sana'a,44.2075,15.352,World Bank
+ZAF,South Africa,ZA,Sub-Saharan Africa,Upper middle income,Pretoria,28.1871,-25.746,World Bank
+ZMB,Zambia,ZM,Sub-Saharan Africa,Lower middle income,Lusaka,28.2937,-15.3982,World Bank
+ZWE,Zimbabwe,ZW,Sub-Saharan Africa,Lower middle income,Harare,31.0672,-17.8312,World Bank

@@ -1,0 +1,137 @@
+[
+  {
+    "path": "datasets/AG.LND.PRCP.MM/API_AG.LND.PRCP.MM_DS2_en_csv_v2_73217.csv",
+    "bytes": 113403,
+    "sha256": "d07b101b93cf44d8d65d0fbed20adadaed6bab0f9892819fe5f0a1a2ee21933a"
+  },
+  {
+    "path": "datasets/AG.LND.PRCP.MM/Metadata_Country_API_AG.LND.PRCP.MM_DS2_en_csv_v2_73217.csv",
+    "bytes": 65232,
+    "sha256": "eb2b248a5a2dd23d0238b210475ca8a3753d0ae7b1207828c7db377c592880a1"
+  },
+  {
+    "path": "datasets/AG.LND.PRCP.MM/Metadata_Indicator_API_AG.LND.PRCP.MM_DS2_en_csv_v2_73217.csv",
+    "bytes": 501,
+    "sha256": "49833e5e47b3b8e76e409116838f79e3117ebb27c106344bae773231cfb74ab8"
+  },
+  {
+    "path": "datasets/ER.H2O.FWAG.ZS/API_ER.H2O.FWAG.ZS_DS2_en_csv_v2_79822.csv",
+    "bytes": 155809,
+    "sha256": "7574ce5bb295315dc205059d2367827d147c220d950481342b17653978393847"
+  },
+  {
+    "path": "datasets/ER.H2O.FWAG.ZS/Metadata_Country_API_ER.H2O.FWAG.ZS_DS2_en_csv_v2_79822.csv",
+    "bytes": 65232,
+    "sha256": "eb2b248a5a2dd23d0238b210475ca8a3753d0ae7b1207828c7db377c592880a1"
+  },
+  {
+    "path": "datasets/ER.H2O.FWAG.ZS/Metadata_Indicator_API_ER.H2O.FWAG.ZS_DS2_en_csv_v2_79822.csv",
+    "bytes": 1013,
+    "sha256": "e995faec8cb1c1b3bf07ba8725776684990a9b80abdd59a3dcae6dafa0c6381d"
+  },
+  {
+    "path": "datasets/ER.H2O.FWDM.ZS/API_ER.H2O.FWDM.ZS_DS2_en_csv_v2_79815.csv",
+    "bytes": 155180,
+    "sha256": "b7aaa37df909e2ca6a5049801b36a79b6fc0ba8ffcec7557f10ac8f21539d019"
+  },
+  {
+    "path": "datasets/ER.H2O.FWDM.ZS/Metadata_Country_API_ER.H2O.FWDM.ZS_DS2_en_csv_v2_79815.csv",
+    "bytes": 65232,
+    "sha256": "eb2b248a5a2dd23d0238b210475ca8a3753d0ae7b1207828c7db377c592880a1"
+  },
+  {
+    "path": "datasets/ER.H2O.FWDM.ZS/Metadata_Indicator_API_ER.H2O.FWDM.ZS_DS2_en_csv_v2_79815.csv",
+    "bytes": 1065,
+    "sha256": "d7670e9e95d837ec15d5cf80f3856e24acd2cb2f8dd4d7b6500023649d0891ec"
+  },
+  {
+    "path": "datasets/ER.H2O.FWIN.ZS/API_ER.H2O.FWIN.ZS_DS2_en_csv_v2_79799.csv",
+    "bytes": 152627,
+    "sha256": "90a4cfa4ea454f2828037095e4dbe5c6878f47bb9f57e627d0d5396eac89a8b0"
+  },
+  {
+    "path": "datasets/ER.H2O.FWIN.ZS/Metadata_Country_API_ER.H2O.FWIN.ZS_DS2_en_csv_v2_79799.csv",
+    "bytes": 65232,
+    "sha256": "eb2b248a5a2dd23d0238b210475ca8a3753d0ae7b1207828c7db377c592880a1"
+  },
+  {
+    "path": "datasets/ER.H2O.FWIN.ZS/Metadata_Indicator_API_ER.H2O.FWIN.ZS_DS2_en_csv_v2_79799.csv",
+    "bytes": 1051,
+    "sha256": "6de1860583b88e57bb153cbf9e2012a5dc968dc6b014b6581e4e2ee2294cfba6"
+  },
+  {
+    "path": "datasets/ER.H2O.FWST.ZS/API_ER.H2O.FWST.ZS_DS2_en_csv_v2_68530.csv",
+    "bytes": 156391,
+    "sha256": "9a763995b6133f1946f5c748ff4ec0798964e39bf627b2145b4261513b8c0e58"
+  },
+  {
+    "path": "datasets/ER.H2O.FWST.ZS/Metadata_Country_API_ER.H2O.FWST.ZS_DS2_en_csv_v2_68530.csv",
+    "bytes": 65232,
+    "sha256": "eb2b248a5a2dd23d0238b210475ca8a3753d0ae7b1207828c7db377c592880a1"
+  },
+  {
+    "path": "datasets/ER.H2O.FWST.ZS/Metadata_Indicator_API_ER.H2O.FWST.ZS_DS2_en_csv_v2_68530.csv",
+    "bytes": 935,
+    "sha256": "05fb47b0f433124f6695ecc2a635dc965ff3fa31ee7f4b826a316c1b451941d1"
+  },
+  {
+    "path": "datasets/ER.H2O.FWTL.K3/API_ER.H2O.FWTL.K3_DS2_en_csv_v2_79831.csv",
+    "bytes": 131261,
+    "sha256": "196109e19148bd9ca108c10ebcf6aa3d4ef4f2cbad6cd595c59e57c7e7da2326"
+  },
+  {
+    "path": "datasets/ER.H2O.FWTL.K3/Metadata_Country_API_ER.H2O.FWTL.K3_DS2_en_csv_v2_79831.csv",
+    "bytes": 65232,
+    "sha256": "eb2b248a5a2dd23d0238b210475ca8a3753d0ae7b1207828c7db377c592880a1"
+  },
+  {
+    "path": "datasets/ER.H2O.FWTL.K3/Metadata_Indicator_API_ER.H2O.FWTL.K3_DS2_en_csv_v2_79831.csv",
+    "bytes": 1183,
+    "sha256": "4d70411300a56b04933caec0a1acebeca275b6d15ba7a4b4a8bb70b732edfe3a"
+  },
+  {
+    "path": "datasets/ER.H2O.INTR.PC/API_ER.H2O.INTR.PC_DS2_en_csv_v2_78953.csv",
+    "bytes": 292803,
+    "sha256": "f5846ef88ee4868afd1811c485e3d10ecdab9797cd493400ffe620b9eade2d72"
+  },
+  {
+    "path": "datasets/ER.H2O.INTR.PC/Metadata_Country_API_ER.H2O.INTR.PC_DS2_en_csv_v2_78953.csv",
+    "bytes": 65232,
+    "sha256": "eb2b248a5a2dd23d0238b210475ca8a3753d0ae7b1207828c7db377c592880a1"
+  },
+  {
+    "path": "datasets/ER.H2O.INTR.PC/Metadata_Indicator_API_ER.H2O.INTR.PC_DS2_en_csv_v2_78953.csv",
+    "bytes": 702,
+    "sha256": "8f39629d5e28154f2fb5a3f56c39acad443f445d91aadf409e270feb654aabed"
+  },
+  {
+    "path": "datasets/SP.POP.TOTL/API_SP.POP.TOTL_DS2_en_csv_v2_58181.csv",
+    "bytes": 196626,
+    "sha256": "6a3173ab4dec5889c67e0f40911323db43e6f1a6cb72d15945f1800e7d137941"
+  },
+  {
+    "path": "datasets/SP.POP.TOTL/Metadata_Country_API_SP.POP.TOTL_DS2_en_csv_v2_58181.csv",
+    "bytes": 65232,
+    "sha256": "eb2b248a5a2dd23d0238b210475ca8a3753d0ae7b1207828c7db377c592880a1"
+  },
+  {
+    "path": "datasets/SP.POP.TOTL/Metadata_Indicator_API_SP.POP.TOTL_DS2_en_csv_v2_58181.csv",
+    "bytes": 901,
+    "sha256": "f68a7b682fb54623c41e4f73185028285d3e53698f4eb7f595b8214d9cd13147"
+  },
+  {
+    "path": "sdg_642_codelists.json",
+    "bytes": 2607,
+    "sha256": "6ab9a85f41fcddaaf2535e1df42ef66808f8ef305e1004e1b00b8dad5a0b16ea"
+  },
+  {
+    "path": "sdg_642_water_stress.json",
+    "bytes": 14145027,
+    "sha256": "4d9113b91e756cb53180c350dc9078610eab8ba3659347258216cecbc9584321"
+  },
+  {
+    "path": "wb_countries.json",
+    "bytes": 125741,
+    "sha256": "e350163d63664ca535a309a047ec0b22f6f6fbc49d5f606aa6b8816cc5b00bd1"
+  }
+]

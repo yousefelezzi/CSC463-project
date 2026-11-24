@@ -1,0 +1,41 @@
+step,metric,before,after
+country_metadata,metadata rows (after includes 2 UN-only territories),296,219
+AG.LND.PRCP.MM:aggregates,country-year cells,17556,14322
+AG.LND.PRCP.MM:missing,missing cells before; null cells after including invalid values,3874,3874
+AG.LND.PRCP.MM:invalid,invalid values in analytic value column,0,0
+AG.LND.PRCP.MM:duplicates,rows,14322,14322
+ER.H2O.FWAG.ZS:aggregates,country-year cells,17556,14322
+ER.H2O.FWAG.ZS:missing,missing cells before; null cells after including invalid values,8495,8499
+ER.H2O.FWAG.ZS:invalid,invalid values in analytic value column,4,0
+ER.H2O.FWAG.ZS:duplicates,rows,14322,14322
+ER.H2O.FWDM.ZS:aggregates,country-year cells,17556,14322
+ER.H2O.FWDM.ZS:missing,missing cells before; null cells after including invalid values,8510,8537
+ER.H2O.FWDM.ZS:invalid,invalid values in analytic value column,27,0
+ER.H2O.FWDM.ZS:duplicates,rows,14322,14322
+ER.H2O.FWIN.ZS:aggregates,country-year cells,17556,14322
+ER.H2O.FWIN.ZS:missing,missing cells before; null cells after including invalid values,8632,8632
+ER.H2O.FWIN.ZS:invalid,invalid values in analytic value column,0,0
+ER.H2O.FWIN.ZS:duplicates,rows,14322,14322
+ER.H2O.FWST.ZS:aggregates,country-year cells,17556,14322
+ER.H2O.FWST.ZS:missing,missing cells before; null cells after including invalid values,8122,8122
+ER.H2O.FWST.ZS:invalid,invalid values in analytic value column,0,0
+ER.H2O.FWST.ZS:duplicates,rows,14322,14322
+ER.H2O.FWTL.K3:aggregates,country-year cells,17556,14322
+ER.H2O.FWTL.K3:missing,missing cells before; null cells after including invalid values,8038,8038
+ER.H2O.FWTL.K3:invalid,invalid values in analytic value column,0,0
+ER.H2O.FWTL.K3:duplicates,rows,14322,14322
+ER.H2O.INTR.PC:aggregates,country-year cells,17556,14322
+ER.H2O.INTR.PC:missing,missing cells before; null cells after including invalid values,3884,3884
+ER.H2O.INTR.PC:invalid,invalid values in analytic value column,0,0
+ER.H2O.INTR.PC:duplicates,rows,14322,14322
+SP.POP.TOTL:aggregates,country-year cells,17556,14322
+SP.POP.TOTL:missing,missing cells before; null cells after including invalid values,30,30
+SP.POP.TOTL:invalid,invalid values in analytic value column,0,0
+SP.POP.TOTL:duplicates,rows,14322,14322
+wb_outliers,outliers explicitly flagged,0,5862
+un_aggregates,country/territory observations,20016,17232
+un_country_names,country names inconsistent with canonical dimension,2496,0
+un_year_type,floating-point years,17232,0
+un_values,missing/invalid measurements,745,745
+un_duplicates,rows,17232,17232
+un_outliers,outliers explicitly flagged,0,1890

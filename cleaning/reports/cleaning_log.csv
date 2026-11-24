@@ -1,0 +1,41 @@
+step,issue,action,rows_affected,justification
+country_metadata,Country metadata includes aggregate economies,Exclude aggregates; trim labels; type coordinates; add two UN-only territories,79,Do not count regions as countries; retain UN territories without inventing WB metadata
+AG.LND.PRCP.MM:aggregates,World/regional/economic totals mixed with countries,Exclude aggregate observations,3234,Avoid double counting in later country and regional analysis
+AG.LND.PRCP.MM:missing,Sparse annual series,Retain null values with missing status; no interpolation or zero fill,3874,Different reporting years do not justify inventing observations
+AG.LND.PRCP.MM:invalid,"Negative, nonfinite, unparseable values or sector shares above 100","Set cleaned value to null, retain raw_value and invalid status",0,Sector shares are bounded percentages; stress percentages have no 100 percent cap
+AG.LND.PRCP.MM:duplicates,Possible duplicate observations,Remove exact duplicates; fail on conflicting keys,0,Never average or arbitrarily choose conflicting observations
+ER.H2O.FWAG.ZS:aggregates,World/regional/economic totals mixed with countries,Exclude aggregate observations,3234,Avoid double counting in later country and regional analysis
+ER.H2O.FWAG.ZS:missing,Sparse annual series,Retain null values with missing status; no interpolation or zero fill,8495,Different reporting years do not justify inventing observations
+ER.H2O.FWAG.ZS:invalid,"Negative, nonfinite, unparseable values or sector shares above 100","Set cleaned value to null, retain raw_value and invalid status",4,Sector shares are bounded percentages; stress percentages have no 100 percent cap
+ER.H2O.FWAG.ZS:duplicates,Possible duplicate observations,Remove exact duplicates; fail on conflicting keys,0,Never average or arbitrarily choose conflicting observations
+ER.H2O.FWDM.ZS:aggregates,World/regional/economic totals mixed with countries,Exclude aggregate observations,3234,Avoid double counting in later country and regional analysis
+ER.H2O.FWDM.ZS:missing,Sparse annual series,Retain null values with missing status; no interpolation or zero fill,8510,Different reporting years do not justify inventing observations
+ER.H2O.FWDM.ZS:invalid,"Negative, nonfinite, unparseable values or sector shares above 100","Set cleaned value to null, retain raw_value and invalid status",27,Sector shares are bounded percentages; stress percentages have no 100 percent cap
+ER.H2O.FWDM.ZS:duplicates,Possible duplicate observations,Remove exact duplicates; fail on conflicting keys,0,Never average or arbitrarily choose conflicting observations
+ER.H2O.FWIN.ZS:aggregates,World/regional/economic totals mixed with countries,Exclude aggregate observations,3234,Avoid double counting in later country and regional analysis
+ER.H2O.FWIN.ZS:missing,Sparse annual series,Retain null values with missing status; no interpolation or zero fill,8632,Different reporting years do not justify inventing observations
+ER.H2O.FWIN.ZS:invalid,"Negative, nonfinite, unparseable values or sector shares above 100","Set cleaned value to null, retain raw_value and invalid status",0,Sector shares are bounded percentages; stress percentages have no 100 percent cap
+ER.H2O.FWIN.ZS:duplicates,Possible duplicate observations,Remove exact duplicates; fail on conflicting keys,0,Never average or arbitrarily choose conflicting observations
+ER.H2O.FWST.ZS:aggregates,World/regional/economic totals mixed with countries,Exclude aggregate observations,3234,Avoid double counting in later country and regional analysis
+ER.H2O.FWST.ZS:missing,Sparse annual series,Retain null values with missing status; no interpolation or zero fill,8122,Different reporting years do not justify inventing observations
+ER.H2O.FWST.ZS:invalid,"Negative, nonfinite, unparseable values or sector shares above 100","Set cleaned value to null, retain raw_value and invalid status",0,Sector shares are bounded percentages; stress percentages have no 100 percent cap
+ER.H2O.FWST.ZS:duplicates,Possible duplicate observations,Remove exact duplicates; fail on conflicting keys,0,Never average or arbitrarily choose conflicting observations
+ER.H2O.FWTL.K3:aggregates,World/regional/economic totals mixed with countries,Exclude aggregate observations,3234,Avoid double counting in later country and regional analysis
+ER.H2O.FWTL.K3:missing,Sparse annual series,Retain null values with missing status; no interpolation or zero fill,8038,Different reporting years do not justify inventing observations
+ER.H2O.FWTL.K3:invalid,"Negative, nonfinite, unparseable values or sector shares above 100","Set cleaned value to null, retain raw_value and invalid status",0,Sector shares are bounded percentages; stress percentages have no 100 percent cap
+ER.H2O.FWTL.K3:duplicates,Possible duplicate observations,Remove exact duplicates; fail on conflicting keys,0,Never average or arbitrarily choose conflicting observations
+ER.H2O.INTR.PC:aggregates,World/regional/economic totals mixed with countries,Exclude aggregate observations,3234,Avoid double counting in later country and regional analysis
+ER.H2O.INTR.PC:missing,Sparse annual series,Retain null values with missing status; no interpolation or zero fill,3884,Different reporting years do not justify inventing observations
+ER.H2O.INTR.PC:invalid,"Negative, nonfinite, unparseable values or sector shares above 100","Set cleaned value to null, retain raw_value and invalid status",0,Sector shares are bounded percentages; stress percentages have no 100 percent cap
+ER.H2O.INTR.PC:duplicates,Possible duplicate observations,Remove exact duplicates; fail on conflicting keys,0,Never average or arbitrarily choose conflicting observations
+SP.POP.TOTL:aggregates,World/regional/economic totals mixed with countries,Exclude aggregate observations,3234,Avoid double counting in later country and regional analysis
+SP.POP.TOTL:missing,Sparse annual series,Retain null values with missing status; no interpolation or zero fill,30,Different reporting years do not justify inventing observations
+SP.POP.TOTL:invalid,"Negative, nonfinite, unparseable values or sector shares above 100","Set cleaned value to null, retain raw_value and invalid status",0,Sector shares are bounded percentages; stress percentages have no 100 percent cap
+SP.POP.TOTL:duplicates,Possible duplicate observations,Remove exact duplicates; fail on conflicting keys,0,Never average or arbitrarily choose conflicting observations
+wb_outliers,Extreme values within an indicator,Flag outside 1.5 IQR; retain valid values,5862,Global country distributions are skewed; extremes are not proof of an error
+un_aggregates,UN country and regional observations mixed,Separate aggregates into un_aggregates.csv,2784,Aggregate membership overlaps; do not mix with individual countries
+un_country_names,UN and World Bank country naming differs,Join through reviewed country crosswalk; preserve source labels,2496,Stable country codes permit later SQL/MongoDB joins
+un_year_type,UN years stored as floating point,Validate integral years and convert to integer,17232,Exact annual keys prevent mismatches
+un_values,Values stored as text; possible missing or impossible observations,Parse percentages; retain null statuses; flag outliers,17232,Do not cap stress at 100 or confuse sector stress with sector withdrawal shares
+un_duplicates,Possible duplicate UN observations,Remove exact repeats; fail on conflicting keys,0,Activity and reporting type are part of the observation key
+un_outliers,Extreme stress ratios,Flag within activity using 1.5 IQR; retain values,1890,High stress is central to the guiding question

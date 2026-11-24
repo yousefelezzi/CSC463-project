@@ -1,0 +1,212 @@
+un_area_code,un_area_name,country_code,area_type,country_name,mapping_method
+1,World,,aggregate,,aggregate excluded
+100,Bulgaria,BGR,country_or_territory,Bulgaria,exact name
+104,Myanmar,MMR,country_or_territory,Myanmar,exact name
+108,Burundi,BDI,country_or_territory,Burundi,exact name
+112,Belarus,BLR,country_or_territory,Belarus,exact name
+116,Cambodia,KHM,country_or_territory,Cambodia,exact name
+12,Algeria,DZA,country_or_territory,Algeria,exact name
+120,Cameroon,CMR,country_or_territory,Cameroon,exact name
+124,Canada,CAN,country_or_territory,Canada,exact name
+13,Central America,,aggregate,,aggregate excluded
+132,Cabo Verde,CPV,country_or_territory,Cabo Verde,exact name
+140,Central African Republic,CAF,country_or_territory,Central African Republic,exact name
+143,Central Asia,,aggregate,,aggregate excluded
+144,Sri Lanka,LKA,country_or_territory,Sri Lanka,exact name
+145,Western Asia,,aggregate,,aggregate excluded
+148,Chad,TCD,country_or_territory,Chad,exact name
+15,Northern Africa,,aggregate,,aggregate excluded
+150,Europe,,aggregate,,aggregate excluded
+151,Eastern Europe,,aggregate,,aggregate excluded
+152,Chile,CHL,country_or_territory,Chile,exact name
+154,Northern Europe,,aggregate,,aggregate excluded
+155,Western Europe,,aggregate,,aggregate excluded
+156,China,CHN,country_or_territory,China,exact name
+170,Colombia,COL,country_or_territory,Colombia,exact name
+174,Comoros,COM,country_or_territory,Comoros,exact name
+178,Congo,COG,country_or_territory,"Congo, Rep.",explicit alias
+180,Democratic Republic of the Congo,COD,country_or_territory,"Congo, Dem. Rep.",explicit alias
+188,Costa Rica,CRI,country_or_territory,Costa Rica,exact name
+191,Croatia,HRV,country_or_territory,Croatia,exact name
+192,Cuba,CUB,country_or_territory,Cuba,exact name
+196,Cyprus,CYP,country_or_territory,Cyprus,exact name
+199,Least Developed Countries (LDCs),,aggregate,,aggregate excluded
+20,Andorra,AND,country_or_territory,Andorra,exact name
+202,Sub-Saharan Africa,,aggregate,,aggregate excluded
+203,Czechia,CZE,country_or_territory,Czechia,exact name
+204,Benin,BEN,country_or_territory,Benin,exact name
+208,Denmark,DNK,country_or_territory,Denmark,exact name
+21,Northern America,,aggregate,,aggregate excluded
+212,Dominica,DMA,country_or_territory,Dominica,exact name
+214,Dominican Republic,DOM,country_or_territory,Dominican Republic,exact name
+218,Ecuador,ECU,country_or_territory,Ecuador,exact name
+222,El Salvador,SLV,country_or_territory,El Salvador,exact name
+226,Equatorial Guinea,GNQ,country_or_territory,Equatorial Guinea,exact name
+231,Ethiopia,ETH,country_or_territory,Ethiopia,exact name
+232,Eritrea,ERI,country_or_territory,Eritrea,exact name
+233,Estonia,EST,country_or_territory,Estonia,exact name
+24,Angola,AGO,country_or_territory,Angola,exact name
+242,Fiji,FJI,country_or_territory,Fiji,exact name
+246,Finland,FIN,country_or_territory,Finland,exact name
+250,France,FRA,country_or_territory,France,exact name
+254,French Guiana,GUF,country_or_territory,French Guiana,UN-only territory
+262,Djibouti,DJI,country_or_territory,Djibouti,exact name
+266,Gabon,GAB,country_or_territory,Gabon,exact name
+268,Georgia,GEO,country_or_territory,Georgia,exact name
+270,Gambia,GMB,country_or_territory,"Gambia, The",explicit alias
+275,State of Palestine,PSE,country_or_territory,West Bank and Gaza,explicit alias
+276,Germany,DEU,country_or_territory,Germany,exact name
+28,Antigua and Barbuda,ATG,country_or_territory,Antigua and Barbuda,exact name
+288,Ghana,GHA,country_or_territory,Ghana,exact name
+29,Caribbean,,aggregate,,aggregate excluded
+30,Eastern Asia,,aggregate,,aggregate excluded
+300,Greece,GRC,country_or_territory,Greece,exact name
+308,Grenada,GRD,country_or_territory,Grenada,exact name
+31,Azerbaijan,AZE,country_or_territory,Azerbaijan,exact name
+32,Argentina,ARG,country_or_territory,Argentina,exact name
+320,Guatemala,GTM,country_or_territory,Guatemala,exact name
+324,Guinea,GIN,country_or_territory,Guinea,exact name
+328,Guyana,GUY,country_or_territory,Guyana,exact name
+332,Haiti,HTI,country_or_territory,Haiti,exact name
+34,Southern Asia,,aggregate,,aggregate excluded
+340,Honduras,HND,country_or_territory,Honduras,exact name
+348,Hungary,HUN,country_or_territory,Hungary,exact name
+35,South-Eastern Asia,,aggregate,,aggregate excluded
+352,Iceland,ISL,country_or_territory,Iceland,exact name
+356,India,IND,country_or_territory,India,exact name
+36,Australia,AUS,country_or_territory,Australia,exact name
+360,Indonesia,IDN,country_or_territory,Indonesia,exact name
+364,Iran (Islamic Republic of),IRN,country_or_territory,"Iran, Islamic Rep.",explicit alias
+368,Iraq,IRQ,country_or_territory,Iraq,exact name
+372,Ireland,IRL,country_or_territory,Ireland,exact name
+376,Israel,ISR,country_or_territory,Israel,exact name
+380,Italy,ITA,country_or_territory,Italy,exact name
+384,Côte d'Ivoire,CIV,country_or_territory,Cote d'Ivoire,explicit alias
+388,Jamaica,JAM,country_or_territory,Jamaica,exact name
+39,Southern Europe,,aggregate,,aggregate excluded
+392,Japan,JPN,country_or_territory,Japan,exact name
+398,Kazakhstan,KAZ,country_or_territory,Kazakhstan,exact name
+4,Afghanistan,AFG,country_or_territory,Afghanistan,exact name
+40,Austria,AUT,country_or_territory,Austria,exact name
+400,Jordan,JOR,country_or_territory,Jordan,exact name
+404,Kenya,KEN,country_or_territory,Kenya,exact name
+408,Democratic People's Republic of Korea,PRK,country_or_territory,"Korea, Dem. People's Rep.",explicit alias
+410,Republic of Korea,KOR,country_or_territory,"Korea, Rep.",explicit alias
+414,Kuwait,KWT,country_or_territory,Kuwait,exact name
+417,Kyrgyzstan,KGZ,country_or_territory,Kyrgyz Republic,explicit alias
+418,Lao People's Democratic Republic,LAO,country_or_territory,Lao PDR,explicit alias
+419,Latin America and the Caribbean,,aggregate,,aggregate excluded
+422,Lebanon,LBN,country_or_territory,Lebanon,exact name
+426,Lesotho,LSO,country_or_territory,Lesotho,exact name
+428,Latvia,LVA,country_or_territory,Latvia,exact name
+430,Liberia,LBR,country_or_territory,Liberia,exact name
+432,Landlocked developing countries (LLDCs),,aggregate,,aggregate excluded
+434,Libya,LBY,country_or_territory,Libya,exact name
+440,Lithuania,LTU,country_or_territory,Lithuania,exact name
+442,Luxembourg,LUX,country_or_territory,Luxembourg,exact name
+450,Madagascar,MDG,country_or_territory,Madagascar,exact name
+454,Malawi,MWI,country_or_territory,Malawi,exact name
+458,Malaysia,MYS,country_or_territory,Malaysia,exact name
+462,Maldives,MDV,country_or_territory,Maldives,exact name
+466,Mali,MLI,country_or_territory,Mali,exact name
+470,Malta,MLT,country_or_territory,Malta,exact name
+478,Mauritania,MRT,country_or_territory,Mauritania,exact name
+48,Bahrain,BHR,country_or_territory,Bahrain,exact name
+480,Mauritius,MUS,country_or_territory,Mauritius,exact name
+484,Mexico,MEX,country_or_territory,Mexico,exact name
+496,Mongolia,MNG,country_or_territory,Mongolia,exact name
+498,Republic of Moldova,MDA,country_or_territory,Moldova,explicit alias
+5,South America,,aggregate,,aggregate excluded
+50,Bangladesh,BGD,country_or_territory,Bangladesh,exact name
+504,Morocco,MAR,country_or_territory,Morocco,exact name
+508,Mozambique,MOZ,country_or_territory,Mozambique,exact name
+51,Armenia,ARM,country_or_territory,Armenia,exact name
+512,Oman,OMN,country_or_territory,Oman,exact name
+513,Europe and Northern America,,aggregate,,aggregate excluded
+516,Namibia,NAM,country_or_territory,Namibia,exact name
+52,Barbados,BRB,country_or_territory,Barbados,exact name
+524,Nepal,NPL,country_or_territory,Nepal,exact name
+528,Netherlands (Kingdom of the),NLD,country_or_territory,Netherlands,explicit alias
+53,Australia and New Zealand,,aggregate,,aggregate excluded
+54,Melanesia,,aggregate,,aggregate excluded
+543,Oceania (exc. Australia and New Zealand),,aggregate,,aggregate excluded
+554,New Zealand,NZL,country_or_territory,New Zealand,exact name
+558,Nicaragua,NIC,country_or_territory,Nicaragua,exact name
+56,Belgium,BEL,country_or_territory,Belgium,exact name
+562,Niger,NER,country_or_territory,Niger,exact name
+566,Nigeria,NGA,country_or_territory,Nigeria,exact name
+578,Norway,NOR,country_or_territory,Norway,exact name
+586,Pakistan,PAK,country_or_territory,Pakistan,exact name
+591,Panama,PAN,country_or_territory,Panama,exact name
+598,Papua New Guinea,PNG,country_or_territory,Papua New Guinea,exact name
+60,Bermuda,BMU,country_or_territory,Bermuda,exact name
+600,Paraguay,PRY,country_or_territory,Paraguay,exact name
+604,Peru,PER,country_or_territory,Peru,exact name
+608,Philippines,PHL,country_or_territory,Philippines,exact name
+616,Poland,POL,country_or_territory,Poland,exact name
+62,Central and Southern Asia,,aggregate,,aggregate excluded
+620,Portugal,PRT,country_or_territory,Portugal,exact name
+624,Guinea-Bissau,GNB,country_or_territory,Guinea-Bissau,exact name
+626,Timor-Leste,TLS,country_or_territory,Timor-Leste,exact name
+630,Puerto Rico,PRI,country_or_territory,Puerto Rico (US),explicit alias
+634,Qatar,QAT,country_or_territory,Qatar,exact name
+638,Réunion,REU,country_or_territory,Réunion,UN-only territory
+64,Bhutan,BTN,country_or_territory,Bhutan,exact name
+642,Romania,ROU,country_or_territory,Romania,exact name
+643,Russian Federation,RUS,country_or_territory,Russian Federation,exact name
+646,Rwanda,RWA,country_or_territory,Rwanda,exact name
+659,Saint Kitts and Nevis,KNA,country_or_territory,St. Kitts and Nevis,explicit alias
+662,Saint Lucia,LCA,country_or_territory,St. Lucia,explicit alias
+670,Saint Vincent and the Grenadines,VCT,country_or_territory,St. Vincent and the Grenadines,explicit alias
+678,Sao Tome and Principe,STP,country_or_territory,Sao Tome and Principe,exact name
+68,Bolivia (Plurinational State of),BOL,country_or_territory,Bolivia,explicit alias
+682,Saudi Arabia,SAU,country_or_territory,Saudi Arabia,exact name
+686,Senegal,SEN,country_or_territory,Senegal,exact name
+688,Serbia,SRB,country_or_territory,Serbia,exact name
+694,Sierra Leone,SLE,country_or_territory,Sierra Leone,exact name
+70,Bosnia and Herzegovina,BIH,country_or_territory,Bosnia and Herzegovina,exact name
+702,Singapore,SGP,country_or_territory,Singapore,exact name
+703,Slovakia,SVK,country_or_territory,Slovak Republic,explicit alias
+704,Viet Nam,VNM,country_or_territory,Viet Nam,exact name
+705,Slovenia,SVN,country_or_territory,Slovenia,exact name
+706,Somalia,SOM,country_or_territory,"Somalia, Fed. Rep.",explicit alias
+710,South Africa,ZAF,country_or_territory,South Africa,exact name
+716,Zimbabwe,ZWE,country_or_territory,Zimbabwe,exact name
+72,Botswana,BWA,country_or_territory,Botswana,exact name
+722,Small island developing States (SIDS),,aggregate,,aggregate excluded
+724,Spain,ESP,country_or_territory,Spain,exact name
+728,South Sudan,SSD,country_or_territory,South Sudan,exact name
+729,Sudan,SDN,country_or_territory,Sudan,exact name
+740,Suriname,SUR,country_or_territory,Suriname,exact name
+747,Northern Africa and Western Asia,,aggregate,,aggregate excluded
+748,Eswatini,SWZ,country_or_territory,Eswatini,exact name
+752,Sweden,SWE,country_or_territory,Sweden,exact name
+753,Eastern and South-Eastern Asia,,aggregate,,aggregate excluded
+756,Switzerland,CHE,country_or_territory,Switzerland,exact name
+76,Brazil,BRA,country_or_territory,Brazil,exact name
+760,Syrian Arab Republic,SYR,country_or_territory,Syrian Arab Republic,exact name
+762,Tajikistan,TJK,country_or_territory,Tajikistan,exact name
+764,Thailand,THA,country_or_territory,Thailand,exact name
+768,Togo,TGO,country_or_territory,Togo,exact name
+780,Trinidad and Tobago,TTO,country_or_territory,Trinidad and Tobago,exact name
+784,United Arab Emirates,ARE,country_or_territory,United Arab Emirates,exact name
+788,Tunisia,TUN,country_or_territory,Tunisia,exact name
+792,Türkiye,TUR,country_or_territory,Turkiye,explicit alias
+795,Turkmenistan,TKM,country_or_territory,Turkmenistan,exact name
+8,Albania,ALB,country_or_territory,Albania,exact name
+800,Uganda,UGA,country_or_territory,Uganda,exact name
+804,Ukraine,UKR,country_or_territory,Ukraine,exact name
+807,North Macedonia,MKD,country_or_territory,North Macedonia,exact name
+818,Egypt,EGY,country_or_territory,"Egypt, Arab Rep.",explicit alias
+826,United Kingdom of Great Britain and Northern Ireland,GBR,country_or_territory,United Kingdom,explicit alias
+834,United Republic of Tanzania,TZA,country_or_territory,Tanzania,explicit alias
+84,Belize,BLZ,country_or_territory,Belize,exact name
+840,United States of America,USA,country_or_territory,United States,explicit alias
+854,Burkina Faso,BFA,country_or_territory,Burkina Faso,exact name
+858,Uruguay,URY,country_or_territory,Uruguay,exact name
+860,Uzbekistan,UZB,country_or_territory,Uzbekistan,exact name
+862,Venezuela (Bolivarian Republic of),VEN,country_or_territory,"Venezuela, RB",explicit alias
+887,Yemen,YEM,country_or_territory,"Yemen, Rep.",explicit alias
+894,Zambia,ZMB,country_or_territory,Zambia,exact name
+9,Oceania,,aggregate,,aggregate excluded
+96,Brunei Darussalam,BRN,country_or_territory,Brunei Darussalam,exact name

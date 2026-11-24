@@ -1,0 +1,17 @@
+{
+  "raw_un_records": 20016,
+  "raw_wb_country_indicator_rows": 2128,
+  "raw_wb_year_cells": 140448,
+  "clean_countries": 219,
+  "clean_wb_observations": 114576,
+  "observed_wb_values": 64960,
+  "missing_wb_values": 49585,
+  "invalid_wb_values": 31,
+  "clean_un_observations": 17232,
+  "un_aggregate_observations": 2784,
+  "clean_country_year_rows": 14322,
+  "un_year_min": 2000,
+  "un_year_max": 2023,
+  "wb_outlier_flags": 5862,
+  "un_outlier_flags": 1890
+}
