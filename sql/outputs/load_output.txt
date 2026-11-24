@@ -1,0 +1,17 @@
+      table_name       | row_count 
+-----------------------+-----------
+ region                |         7
+ income_level          |         4
+ country               |       219
+ un_area               |       211
+ sector                |         4
+ stress_level          |         5
+ activity              |         4
+ reporting_type        |         3
+ nature                |         7
+ observation_status    |        20
+ indicator             |         8
+ wb_observation        |    114576
+ un_stress_observation |     17232
+(13 rows)
+

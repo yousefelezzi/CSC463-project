@@ -1,0 +1,198 @@
+
+=== Q1. Top 15 countries by total water stress (latest UN year) ===
+ year |     country_name     |                    region_name                    |     income_name     | total_stress_pct | stress_level 
+------+----------------------+---------------------------------------------------+---------------------+------------------+--------------
+ 2023 | Kuwait               | Middle East, North Africa, Afghanistan & Pakistan | High income         |           3850.5 | Critical
+ 2023 | United Arab Emirates | Middle East, North Africa, Afghanistan & Pakistan | High income         |          1437.33 | Critical
+ 2023 | Saudi Arabia         | Middle East, North Africa, Afghanistan & Pakistan | High income         |           974.17 | Critical
+ 2023 | Libya                | Middle East, North Africa, Afghanistan & Pakistan | Upper middle income |           817.14 | Critical
+ 2023 | Qatar                | Middle East, North Africa, Afghanistan & Pakistan | High income         |           431.03 | Critical
+ 2023 | Yemen, Rep.          | Middle East, North Africa, Afghanistan & Pakistan | Low income          |           281.48 | Critical
+ 2023 | Bahrain              | Middle East, North Africa, Afghanistan & Pakistan | High income         |            152.5 | Critical
+ 2023 | Algeria              | Middle East, North Africa, Afghanistan & Pakistan | Upper middle income |           144.81 | Critical
+ 2023 | Turkmenistan         | Europe & Central Asia                             | Upper middle income |           135.21 | Critical
+ 2023 | Syrian Arab Republic | Middle East, North Africa, Afghanistan & Pakistan | Low income          |           124.36 | Critical
+ 2023 | Uzbekistan           | Europe & Central Asia                             | Lower middle income |           123.03 | Critical
+ 2023 | Israel               | Middle East, North Africa, Afghanistan & Pakistan | High income         |           119.58 | Critical
+ 2023 | Sudan                | Sub-Saharan Africa                                | Low income          |           118.66 | Critical
+ 2023 | Oman                 | Middle East, North Africa, Afghanistan & Pakistan | High income         |           116.71 | Critical
+ 2023 | Egypt, Arab Rep.     | Middle East, North Africa, Afghanistan & Pakistan | Lower middle income |           112.93 | Critical
+
+
+=== Q2. Regional risk profile (latest UN year, regions with >= 5 countries) ===
+                    region_name                    | countries_reporting | high_or_critical | pct_high_or_critical | median_stress_pct | max_stress_pct 
+---------------------------------------------------+---------------------+------------------+----------------------+-------------------+----------------
+ Middle East, North Africa, Afghanistan & Pakistan |                  23 |               16 |                 69.6 |            112.93 |         3850.5
+ South Asia                                        |                   6 |                1 |                 16.7 |              8.97 |          90.79
+ East Asia & Pacific                               |                  20 |                1 |                  5.0 |              7.55 |          85.22
+ Sub-Saharan Africa                                |                  47 |                2 |                  4.3 |              4.23 |         118.66
+ Europe & Central Asia                             |                  48 |                2 |                  4.2 |             12.12 |         135.21
+ Latin America & Caribbean                         |                  33 |                1 |                  3.0 |              7.54 |           87.5
+
+
+=== Q3. Average sector share of water stress by region (countries > 25%, latest UN year) ===
+                    region_name                    |     sector_name      | stressed_countries | avg_pct_of_country_stress 
+---------------------------------------------------+----------------------+--------------------+---------------------------
+ East Asia & Pacific                               | Agriculture          |                  7 |                      73.9
+ East Asia & Pacific                               | Services & municipal |                  7 |                      14.9
+ East Asia & Pacific                               | Industry             |                  7 |                      11.2
+ Europe & Central Asia                             | Agriculture          |                 17 |                      56.3
+ Europe & Central Asia                             | Industry             |                 17 |                      23.3
+ Europe & Central Asia                             | Services & municipal |                 17 |                      20.4
+ Latin America & Caribbean                         | Agriculture          |                  4 |                      57.1
+ Latin America & Caribbean                         | Services & municipal |                  4 |                      36.9
+ Latin America & Caribbean                         | Industry             |                  4 |                       5.9
+ Middle East, North Africa, Afghanistan & Pakistan | Agriculture          |                 21 |                      66.2
+ Middle East, North Africa, Afghanistan & Pakistan | Services & municipal |                 21 |                      28.0
+ Middle East, North Africa, Afghanistan & Pakistan | Industry             |                 21 |                       5.7
+ South Asia                                        | Agriculture          |                  2 |                      88.9
+ South Asia                                        | Services & municipal |                  2 |                       6.8
+ South Asia                                        | Industry             |                  2 |                       4.3
+ Sub-Saharan Africa                                | Agriculture          |                  8 |                      76.2
+ Sub-Saharan Africa                                | Services & municipal |                  8 |                      18.1
+ Sub-Saharan Africa                                | Industry             |                  8 |                       5.7
+
+
+=== Q4. Top 3 most stressed countries within each region (latest UN year) ===
+                    region_name                    | region_rank |     country_name     | total_stress_pct 
+---------------------------------------------------+-------------+----------------------+------------------
+ East Asia & Pacific                               |           1 | Korea, Rep.          |            85.22
+ East Asia & Pacific                               |           2 | China                |            41.59
+ East Asia & Pacific                               |           3 | Japan                |             35.4
+ Europe & Central Asia                             |           1 | Turkmenistan         |           135.21
+ Europe & Central Asia                             |           2 | Uzbekistan           |           123.03
+ Europe & Central Asia                             |           3 | Tajikistan           |            69.94
+ Latin America & Caribbean                         |           1 | Barbados             |             87.5
+ Latin America & Caribbean                         |           2 | Mexico               |            44.95
+ Latin America & Caribbean                         |           3 | Dominican Republic   |            39.55
+ Middle East, North Africa, Afghanistan & Pakistan |           1 | Kuwait               |           3850.5
+ Middle East, North Africa, Afghanistan & Pakistan |           2 | United Arab Emirates |          1437.33
+ Middle East, North Africa, Afghanistan & Pakistan |           3 | Saudi Arabia         |           974.17
+ North America                                     |           1 | United States        |            24.54
+ North America                                     |           2 | Bermuda              |             4.24
+ North America                                     |           3 | Canada               |             3.72
+ South Asia                                        |           1 | Sri Lanka            |            90.79
+ South Asia                                        |           2 | India                |            65.87
+ South Asia                                        |           3 | Maldives             |             9.62
+ Sub-Saharan Africa                                |           1 | Sudan                |           118.66
+ Sub-Saharan Africa                                |           2 | Eswatini             |            77.56
+ Sub-Saharan Africa                                |           3 | South Africa         |             67.6
+
+
+=== Q5. Largest increases in total water stress since 2000 (countries with 20+ years) ===
+  country_name   | first_year | first_stress_pct | latest_year | latest_stress_pct | change_pp | latest_3y_moving_avg 
+-----------------+------------+------------------+-------------+-------------------+-----------+----------------------
+ Kuwait          |       2000 |          1928.63 |        2023 |            3850.5 |   1921.87 |              3850.50
+ Qatar           |       2000 |           199.83 |        2023 |            431.03 |    231.20 |               431.03
+ Libya           |       2000 |           615.43 |        2023 |            817.14 |    201.71 |               817.14
+ Saudi Arabia    |       2000 |           819.76 |        2023 |            974.17 |    154.41 |               974.17
+ Yemen, Rep.     |       2000 |           161.14 |        2023 |            281.48 |    120.34 |               281.48
+ Algeria         |       2000 |            85.83 |        2023 |            144.81 |     58.98 |               143.40
+ Cabo Verde      |       2001 |             7.18 |        2023 |             59.68 |     52.50 |                58.85
+ North Macedonia |       2000 |            16.75 |        2023 |             65.88 |     49.13 |                52.12
+ South Africa    |       2000 |            31.87 |        2023 |              67.6 |     35.73 |                67.36
+ Mali            |       2000 |             7.45 |        2023 |             42.95 |     35.50 |                42.95
+
+
+=== Q6. Dominant sector in countries with total stress > 50% (latest UN year) ===
+                    region_name                    | countries_over_50pct | agriculture_dominant | industry_dominant | services_dominant 
+---------------------------------------------------+----------------------+----------------------+-------------------+-------------------
+ Middle East, North Africa, Afghanistan & Pakistan |                   19 |                   15 |                 1 |                 3
+ Europe & Central Asia                             |                    7 |                    5 |                 1 |                 1
+ Sub-Saharan Africa                                |                    4 |                    3 |                 0 |                 1
+ South Asia                                        |                    2 |                    2 |                 0 |                 0
+ Latin America & Caribbean                         |                    1 |                    1 |                 0 |                 0
+ East Asia & Pacific                               |                    1 |                    1 |                 0 |                 0
+ ALL REGIONS                                       |                   34 |                   27 |                 2 |                 5
+
+
+=== Q7. Double risk: stress > 75% and renewable water < 1,000 m3/person (latest common year) ===
+ year |     country_name     |                    region_name                    | total_stress_pct | renewable_m3_per_person | population_millions 
+------+----------------------+---------------------------------------------------+------------------+-------------------------+---------------------
+ 2022 | Pakistan             | Middle East, North Africa, Afghanistan & Pakistan |           109.99 |                     226 |               243.7
+ 2022 | Egypt, Arab Rep.     | Middle East, North Africa, Afghanistan & Pakistan |           112.93 |                       9 |               112.6
+ 2022 | Sudan                | Sub-Saharan Africa                                |           118.66 |                      81 |                49.4
+ 2022 | Algeria              | Middle East, North Africa, Afghanistan & Pakistan |           144.81 |                     247 |                45.5
+ 2022 | Yemen, Rep.          | Middle East, North Africa, Afghanistan & Pakistan |           281.48 |                      55 |                38.2
+ 2022 | Uzbekistan           | Europe & Central Asia                             |           123.03 |                     468 |                34.9
+ 2022 | Saudi Arabia         | Middle East, North Africa, Afghanistan & Pakistan |           974.17 |                      75 |                32.2
+ 2022 | Syrian Arab Republic | Middle East, North Africa, Afghanistan & Pakistan |           124.36 |                     318 |                22.5
+ 2022 | Tunisia              | Middle East, North Africa, Afghanistan & Pakistan |            94.51 |                     346 |                12.1
+ 2022 | Jordan               | Middle East, North Africa, Afghanistan & Pakistan |            105.2 |                      61 |                11.3
+ 2022 | United Arab Emirates | Middle East, North Africa, Afghanistan & Pakistan |          1668.67 |                      15 |                10.1
+ 2022 | Turkmenistan         | Europe & Central Asia                             |           135.21 |                     194 |                 7.2
+ 2022 | Libya                | Middle East, North Africa, Afghanistan & Pakistan |           817.14 |                      97 |                 7.2
+ 2022 | Oman                 | Middle East, North Africa, Afghanistan & Pakistan |           116.71 |                     296 |                 4.7
+ 2022 | Kuwait               | Middle East, North Africa, Afghanistan & Pakistan |           3850.5 |                       0 |                 4.6
+ 2022 | Qatar                | Middle East, North Africa, Afghanistan & Pakistan |           431.03 |                      21 |                 2.7
+ 2022 | Bahrain              | Middle East, North Africa, Afghanistan & Pakistan |            152.5 |                       3 |                 1.5
+ 2022 | Barbados             | Latin America & Caribbean                         |             87.5 |                     283 |                 0.3
+
+
+=== Q8. Population living under high/critical water stress by region (latest common year) ===
+ year |                    region_name                    | pop_high_or_critical_m | pop_covered_m | pct_region_pop_exposed | pct_of_all_exposed 
+------+---------------------------------------------------+------------------------+---------------+------------------------+--------------------
+ 2023 | Middle East, North Africa, Afghanistan & Pakistan |                  660.9 |         797.8 |                   82.8 |               79.7
+ 2023 | East Asia & Pacific                               |                   51.7 |        2350.3 |                    2.2 |                6.2
+ 2023 | Sub-Saharan Africa                                |                   51.3 |        1258.7 |                    4.1 |                6.2
+ 2023 | Europe & Central Asia                             |                   43.0 |         922.0 |                    4.7 |                5.2
+ 2023 | South Asia                                        |                   22.0 |        1662.6 |                    1.3 |                2.7
+ 2023 | Latin America & Caribbean                         |                    0.3 |         656.6 |                    0.0 |                0.0
+
+
+=== Q9. Data quality of latest total-stress values by region ===
+                    region_name                    | values_total | normal_country_data | estimated | imputed | invalid_or_missing | pct_country_data 
+---------------------------------------------------+--------------+---------------------+-----------+---------+--------------------+------------------
+ South Asia                                        |            6 |                   0 |         2 |       4 |                  0 |              0.0
+ (no WB region)                                    |            2 |                   0 |         0 |       2 |                  0 |              0.0
+ North America                                     |            3 |                   0 |         0 |       3 |                  0 |              0.0
+ Sub-Saharan Africa                                |           47 |                   6 |        13 |      28 |                  0 |             12.8
+ Latin America & Caribbean                         |           33 |                   5 |         6 |      22 |                  0 |             15.2
+ Middle East, North Africa, Afghanistan & Pakistan |           23 |                   6 |         5 |      12 |                  0 |             26.1
+ East Asia & Pacific                               |           20 |                   6 |         2 |      12 |                  0 |             30.0
+ Europe & Central Asia                             |           48 |                  23 |         3 |      22 |                  0 |             47.9
+
+
+=== Q10a. Agreement between World Bank and UN total water stress (all common country-years) ===
+ country_years | correlation | mean_abs_diff_pp | pct_within_1pp 
+---------------+-------------+------------------+----------------
+          3953 |       0.846 |            10.61 |           83.8
+
+
+=== Q10b. Largest UN vs World Bank disagreements (latest common year) ===
+     country_name     | year | un_pct  | wb_pct  | difference_pp 
+----------------------+------+---------+---------+---------------
+ United Arab Emirates | 2022 | 1668.67 | 1509.93 |        158.74
+ Yemen, Rep.          | 2022 |  281.48 |  169.76 |        111.72
+ Mali                 | 2022 |   42.95 |    8.00 |         34.95
+ Morocco              | 2022 |   20.82 |   50.75 |        -29.93
+ Egypt, Arab Rep.     | 2022 |  112.93 |  141.17 |        -28.24
+ Malta                | 2022 |   45.01 |   72.60 |        -27.59
+ Singapore            | 2022 |    7.04 |   33.26 |        -26.22
+ Kenya                | 2022 |   11.28 |   33.24 |        -21.96
+ Madagascar           | 2022 |   32.05 |   11.26 |         20.79
+ Nigeria              | 2022 |   29.71 |    9.67 |         20.04
+
+
+=== Q11. Population-weighted sector withdrawal shares by region (WB, latest complete year per country) ===
+                    region_name                    | countries | agriculture_pct | industry_pct | domestic_pct 
+---------------------------------------------------+-----------+-----------------+--------------+--------------
+ South Asia                                        |         6 |            90.2 |          2.2 |          7.5
+ Middle East, North Africa, Afghanistan & Pakistan |        23 |            84.5 |          3.3 |         12.2
+ Latin America & Caribbean                         |        33 |            70.9 |         10.2 |         18.9
+ East Asia & Pacific                               |        19 |            68.4 |         14.7 |         16.9
+ Sub-Saharan Africa                                |        48 |            61.7 |         10.4 |         27.9
+ North America                                     |         2 |            36.6 |         50.2 |         13.2
+ Europe & Central Asia                             |        48 |            35.6 |         36.7 |         27.5
+
+
+=== Q12. Creating Power BI views ===
+
+=== Q12 check. Sample rows from vw_powerbi_stress joined to vw_powerbi_country ===
+   country_name   |                    region_name                    | year |     sector_name      | stress_pct | stress_level 
+------------------+---------------------------------------------------+------+----------------------+------------+--------------
+ Egypt, Arab Rep. | Middle East, North Africa, Afghanistan & Pakistan | 2023 | All sectors          |     112.93 | Critical
+ Egypt, Arab Rep. | Middle East, North Africa, Afghanistan & Pakistan | 2023 | Agriculture          |       89.4 | -
+ Egypt, Arab Rep. | Middle East, North Africa, Afghanistan & Pakistan | 2023 | Industry             |       7.87 | -
+ Egypt, Arab Rep. | Middle East, North Africa, Afghanistan & Pakistan | 2023 | Services & municipal |      15.66 | -
+

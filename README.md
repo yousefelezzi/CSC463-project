@@ -2,7 +2,7 @@
 
 **Guiding question: Which sectors and regions are most at risk of water stress?**
 
-This branch contains Phase 1: raw data, profiles, a reproducible Python cleaning script, a cleaning log, before/after evidence, and clean CSV/JSON files. Later phases will load the outputs into PostgreSQL and MongoDB and build a Power BI dashboard.
+This branch contains Phase 1 (raw data, profiles, a reproducible Python cleaning script, a cleaning log, before/after evidence, and clean CSV/JSON files) and Phase 2 (a PostgreSQL schema, load script, analytical queries and Power BI views in `sql/`). Later phases will load the nested data into MongoDB and build a Power BI dashboard.
 
 ## Reproduce Phase 1
 
@@ -18,6 +18,19 @@ python -m venv .venv
 On macOS/Linux, use `.venv/bin/python` instead. No database, credentials, network access or Jupyter installation is needed to clean the bundled snapshot. Validation used Python 3.12 and pandas 3.0.1.
 
 The script regenerates `data/clean/` and `cleaning/reports/` without modifying `data/raw/`. Optional `--raw-dir`, `--output-dir`, and `--reports-dir` arguments accept other paths. Conflicting observation keys stop the run for investigation.
+
+## Reproduce Phase 2 (PostgreSQL)
+
+Requires PostgreSQL 15+ with `psql`. Run from the repository root after Phase 1:
+
+```bash
+createdb water
+psql -d water -v ON_ERROR_STOP=1 -f sql/schema.sql
+psql -d water -v ON_ERROR_STOP=1 -f sql/load.sql
+psql -d water -v ON_ERROR_STOP=1 -f sql/queries.sql
+```
+
+See [`sql/README.md`](sql/README.md) for the table mapping, the 12 queries and what each one shows, and the Power BI views. The ER diagram is in [`sql/er_diagram.md`](sql/er_diagram.md).
 
 ## Sources and acquisition
 
@@ -46,6 +59,7 @@ The **20,016 actual UN records alone** exceed the 10,000-record requirement. Wid
 | `cleaning/reports/before_after.csv` | Evidence for aggregate separation, country names, year types, missing/invalid values, duplicates and outlier flags |
 | `cleaning/reports/summary.json` | Dataset totals and coverage |
 | `tests/test_cleaning.py` | Edge cases, source preservation, reproducibility and output integrity checks |
+| `sql/` | Phase 2: `schema.sql`, `load.sql`, `queries.sql`, ER diagram, saved query outputs |
 
 ## Cleaning decisions
 
