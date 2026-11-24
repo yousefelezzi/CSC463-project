@@ -1,0 +1,3 @@
+# Keep source bytes and generated report hashes stable across Windows/Linux.
+data/** -text
+cleaning/reports/** -text
