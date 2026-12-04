@@ -1,0 +1,8 @@
+region_name,countries,high_or_critical_countries,double_risk_countries,people_at_high_stress_millions,pct_of_region_population,pct_of_all_exposed,main_driver_in_high_stress_countries,pct_country_reported
+"Middle East, North Africa, Afghanistan & Pakistan",23,16,14,647.9,82.8,79.5,Agriculture,43.5
+East Asia & Pacific,20,1,0,51.7,2.2,6.3,Agriculture,35.0
+Sub-Saharan Africa,47,2,1,50.6,4.1,6.2,Agriculture,17.0
+Europe & Central Asia,46,2,2,42.2,4.6,5.2,Agriculture,63.0
+South Asia,6,1,0,22.2,1.3,2.7,Agriculture,0.0
+Latin America & Caribbean,33,1,1,0.3,0.0,0.0,Agriculture,21.2
+North America,3,0,0,0.0,0.0,0.0,,0.0

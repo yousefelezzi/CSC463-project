@@ -1,0 +1,179 @@
+country_code,country_name,region_name,income_name,year,total_stress_pct,stress_level,dominant_sector,dominant_sector_share_pct,population,renewable_water_m3_per_capita,high_or_critical_stress,water_scarce,double_risk,people_at_high_stress,data_quality,footnote_count
+KWT,Kuwait,"Middle East, North Africa, Afghanistan & Pakistan",High income,2022,3850.5,Critical,Agriculture,62.3,4589643,0.0,True,True,True,4589643,Estimated,0
+ARE,United Arab Emirates,"Middle East, North Africa, Afghanistan & Pakistan",High income,2022,1668.67,Critical,Services & municipal,51.8,10074977,14.9,True,True,True,10074977,Country reported,0
+SAU,Saudi Arabia,"Middle East, North Africa, Afghanistan & Pakistan",High income,2022,974.17,Critical,Agriculture,81.6,32175224,74.6,True,True,True,32175224,Imputed,0
+LBY,Libya,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,2022,817.14,Critical,Agriculture,83.2,7223805,96.9,True,True,True,7223805,Imputed,0
+QAT,Qatar,"Middle East, North Africa, Afghanistan & Pakistan",High income,2022,431.03,Critical,Services & municipal,62.4,2657333,21.1,True,True,True,2657333,Country reported,0
+YEM,"Yemen, Rep.","Middle East, North Africa, Afghanistan & Pakistan",Low income,2022,281.48,Critical,Agriculture,90.7,38222876,54.9,True,True,True,38222876,Imputed,0
+BHR,Bahrain,"Middle East, North Africa, Afghanistan & Pakistan",High income,2022,152.5,Critical,Services & municipal,63.4,1524693,2.6,True,True,True,1524693,Estimated,0
+DZA,Algeria,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,2022,144.81,Critical,Agriculture,67.4,45477389,247.3,True,True,True,45477389,Country reported,0
+TKM,Turkmenistan,Europe & Central Asia,Upper middle income,2022,135.21,Critical,Agriculture,92.8,7230193,194.3,True,True,True,7230193,Imputed,0
+ISR,Israel,"Middle East, North Africa, Afghanistan & Pakistan",High income,2022,129.67,Critical,Agriculture,46.6,9557500,,True,False,False,9557500,Country reported,0
+SYR,Syrian Arab Republic,"Middle East, North Africa, Afghanistan & Pakistan",Low income,2022,124.36,Critical,Agriculture,87.5,22462173,317.5,True,True,True,22462173,Estimated,0
+UZB,Uzbekistan,Europe & Central Asia,Lower middle income,2022,123.03,Critical,Agriculture,92.1,34938955,467.7,True,True,True,34938955,Country reported,0
+SDN,Sudan,Sub-Saharan Africa,Low income,2022,118.66,Critical,Agriculture,96.2,49383346,81.0,True,True,True,49383346,Imputed,0
+OMN,Oman,"Middle East, North Africa, Afghanistan & Pakistan",High income,2022,116.71,Critical,Agriculture,80.8,4730226,296.0,True,True,True,4730226,Imputed,0
+EGY,"Egypt, Arab Rep.","Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,2022,112.93,Critical,Agriculture,79.2,112618250,8.9,True,True,True,112618250,Estimated,0
+PAK,Pakistan,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,2022,109.99,Critical,Agriculture,94.0,243700667,225.7,True,True,True,243700667,Country reported,0
+JOR,Jordan,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,2022,105.2,Critical,Agriculture,51.6,11256263,60.6,True,True,True,11256263,Country reported,0
+TUN,Tunisia,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,2022,94.51,High,Agriculture,74.6,12119334,346.1,True,True,True,12119334,Country reported,0
+LKA,Sri Lanka,South Asia,Upper middle income,2022,90.79,High,Agriculture,87.4,22181000,2380.4,True,False,False,22181000,Imputed,0
+BRB,Barbados,Latin America & Caribbean,High income,2022,87.5,High,Agriculture,67.7,282318,283.4,True,True,True,282318,Imputed,0
+KOR,"Korea, Rep.",East Asia & Pacific,High income,2022,85.22,High,Agriculture,58.9,51672569,1255.0,True,False,False,51672569,Imputed,0
+IRN,"Iran, Islamic Rep.","Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,2022,80.43,High,Agriculture,92.2,89524246,1435.4,True,False,False,89524246,Imputed,0
+SWZ,Eswatini,Sub-Saharan Africa,Lower middle income,2022,77.56,High,Agriculture,94.2,1218917,2165.9,True,False,False,1218917,Estimated,0
+TJK,Tajikistan,Europe & Central Asia,Lower middle income,2022,69.94,Medium,Agriculture,74.5,10182222,6232.4,False,False,False,0,Imputed,0
+IRQ,Iraq,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,2022,67.81,Medium,Agriculture,77.0,44070551,798.7,False,True,False,0,Country reported,0
+ZAF,South Africa,Sub-Saharan Africa,Upper middle income,2022,67.6,Medium,Agriculture,59.4,62378410,718.2,False,True,False,0,Country reported,0
+IND,India,South Asia,Lower middle income,2022,65.87,Medium,Agriculture,90.4,1425423212,1014.4,False,False,False,0,Estimated,0
+ARM,Armenia,Europe & Central Asia,Upper middle income,2022,61.97,Medium,Agriculture,77.5,2969200,2310.0,False,False,False,0,Country reported,0
+CPV,Cabo Verde,Sub-Saharan Africa,Upper middle income,2022,59.68,Medium,Services & municipal,58.9,519741,577.2,False,True,False,0,Country reported,0
+LBN,Lebanon,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,2022,58.79,Medium,Industry,48.9,5744489,835.6,False,True,False,0,Imputed,0
+AZE,Azerbaijan,Europe & Central Asia,Upper middle income,2022,57.53,Medium,Agriculture,92.2,10141756,800.2,False,True,False,0,Country reported,0
+AFG,Afghanistan,"Middle East, North Africa, Afghanistan & Pakistan",Low income,2022,54.76,Medium,Agriculture,98.2,40578842,1161.9,False,False,False,0,Imputed,0
+PSE,West Bank and Gaza,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,2022,53.29,Medium,Services & municipal,56.3,5043612,,False,False,False,0,Country reported,0
+BEL,Belgium,Europe & Central Asia,High income,2022,52.83,Medium,Industry,84.1,11680210,1027.4,False,False,False,0,Estimated,0
+MKD,North Macedonia,Europe & Central Asia,Upper middle income,2022,52.55,Medium,Services & municipal,14.1,1831712,2948.1,False,False,False,0,Country reported,0
+KGZ,Kyrgyz Republic,Europe & Central Asia,Lower middle income,2022,49.72,Low,Agriculture,92.7,6975220,7014.8,False,False,False,0,Imputed,0
+TUR,Turkiye,Europe & Central Asia,Upper middle income,2022,47.89,Low,Agriculture,86.9,84979913,2671.2,False,False,False,0,Country reported,0
+ZWE,Zimbabwe,Sub-Saharan Africa,Lower middle income,2022,46.09,Low,Agriculture,87.2,16069056,763.0,False,True,False,0,Imputed,0
+MLT,Malta,"Middle East, North Africa, Afghanistan & Pakistan",High income,2022,45.01,Low,Services & municipal,63.8,531113,95.1,False,True,False,0,Country reported,0
+MEX,Mexico,Latin America & Caribbean,Upper middle income,2022,44.95,Low,Agriculture,76.3,128613117,3180.1,False,False,False,0,Country reported,0
+ESP,Spain,Europe & Central Asia,High income,2022,43.25,Low,Agriculture,65.3,47786102,2327.0,False,False,False,0,Imputed,0
+MLI,Mali,Sub-Saharan Africa,Low income,2022,42.95,Low,Agriculture,97.9,23072640,2600.5,False,False,False,0,Imputed,0
+CHN,China,East Asia & Pacific,Upper middle income,2022,42.52,Low,Agriculture,63.1,1412175000,1991.9,False,False,False,0,Country reported,0
+BGR,Bulgaria,Europe & Central Asia,High income,2022,40.22,Low,Industry,71.3,6465097,3248.2,False,False,False,0,Country reported,0
+DOM,Dominican Republic,Latin America & Caribbean,Upper middle income,2022,39.55,Low,Agriculture,83.3,11230734,2092.5,False,False,False,0,Estimated,0
+JPN,Japan,East Asia & Pacific,High income,2022,35.4,Low,Agriculture,68.6,125124989,3436.6,False,False,False,0,Country reported,0
+KAZ,Kazakhstan,Europe & Central Asia,Upper middle income,2022,34.4,Low,Agriculture,57.2,20034609,3211.9,False,False,False,0,Country reported,0
+POL,Poland,Europe & Central Asia,High income,2022,32.49,Low,Industry,65.5,36821749,1455.7,False,False,False,0,Country reported,0
+ETH,Ethiopia,Sub-Saharan Africa,Low income,2022,32.26,Low,Agriculture,91.8,125384287,973.0,False,True,False,0,Estimated,0
+MDG,Madagascar,Sub-Saharan Africa,Low income,2022,32.05,Low,Agriculture,99.4,30437261,11072.0,False,False,False,0,Country reported,0
+KNA,St. Kitts and Nevis,Latin America & Caribbean,High income,2022,31.96,Low,Services & municipal,98.7,46709,513.8,False,True,False,0,Imputed,0
+DEU,Germany,Europe & Central Asia,High income,2022,31.46,Low,Industry,53.8,83177813,1286.4,False,False,False,0,Country reported,0
+CYP,Cyprus,Europe & Central Asia,High income,2022,30.48,Low,Agriculture,61.3,1331370,585.9,False,True,False,0,Country reported,0
+ITA,Italy,Europe & Central Asia,High income,2022,29.77,Low,Agriculture,50.2,59013667,3092.5,False,False,False,0,Estimated,0
+NGA,Nigeria,Sub-Saharan Africa,Lower middle income,2022,29.71,Low,Agriculture,44.2,223150896,990.4,False,True,False,0,Imputed,0
+IDN,Indonesia,East Asia & Pacific,Upper middle income,2022,29.7,Low,Agriculture,85.2,278830529,7239.9,False,False,False,0,Imputed,0
+TLS,Timor-Leste,East Asia & Pacific,Lower middle income,2022,28.27,Low,Agriculture,91.4,1369295,5999.4,False,False,False,0,Imputed,0
+PHL,Philippines,East Asia & Pacific,Upper middle income,2022,27.83,Low,Agriculture,74.6,113964338,4203.1,False,False,False,0,Country reported,0
+PRK,"Korea, Dem. People's Rep.",East Asia & Pacific,Low income,2022,27.74,Low,Agriculture,76.4,26328845,2544.7,False,False,False,0,Imputed,0
+DNK,Denmark,Europe & Central Asia,High income,2022,25.89,Low,Agriculture,54.4,5903037,1016.4,False,False,False,0,Country reported,0
+USA,United States,North America,High income,2022,24.54,No stress,Industry,47.2,333996304,8437.2,False,False,False,0,Imputed,0
+SOM,"Somalia, Fed. Rep.",Sub-Saharan Africa,Low income,2022,24.53,No stress,Agriculture,99.5,17801897,337.0,False,True,False,0,Imputed,0
+MUS,Mauritius,Sub-Saharan Africa,Upper middle income,2022,22.97,No stress,Services & municipal,50.5,1262523,2179.0,False,False,False,0,Country reported,0
+CUB,Cuba,Latin America & Caribbean,Upper middle income,2022,22.17,No stress,Agriculture,65.0,11059820,3446.7,False,False,False,0,Imputed,0
+CZE,Czechia,Europe & Central Asia,High income,2022,21.99,No stress,Industry,55.8,10672118,1232.2,False,False,False,0,Country reported,0
+FRA,France,Europe & Central Asia,High income,2022,21.39,No stress,Industry,63.0,68184457,2933.2,False,False,False,0,Country reported,0
+MAR,Morocco,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,2022,20.82,No stress,Agriculture,87.8,37329064,776.9,False,True,False,0,Estimated,0
+THA,Thailand,East Asia & Pacific,Upper middle income,2022,20.18,No stress,Agriculture,90.3,71735329,3129.7,False,False,False,0,Country reported,0
+TTO,Trinidad and Tobago,Latin America & Caribbean,High income,2022,19.88,No stress,Services & municipal,62.0,1365805,2811.5,False,False,False,0,Estimated,0
+PRI,Puerto Rico (US),Latin America & Caribbean,High income,2022,19.54,No stress,Industry,72.2,3220148,2204.9,False,False,False,0,Imputed,0
+GRC,Greece,Europe & Central Asia,High income,2022,17.77,No stress,Agriculture,81.3,10437805,5556.7,False,False,False,0,Country reported,0
+VNM,Viet Nam,East Asia & Pacific,Upper middle income,2022,17.76,No stress,Agriculture,94.8,99680655,3605.7,False,False,False,0,Imputed,0
+NLD,Netherlands,Europe & Central Asia,High income,2022,16.66,No stress,Industry,70.2,17700982,621.4,False,True,False,0,Country reported,0
+SEN,Senegal,Sub-Saharan Africa,Lower middle income,2022,16.28,No stress,Agriculture,91.3,17651103,1461.7,False,False,False,0,Estimated,0
+GBR,United Kingdom,Europe & Central Asia,High income,2022,14.35,No stress,Services & municipal,74.0,67636000,2143.8,False,False,False,0,Imputed,0
+LCA,St. Lucia,Latin America & Caribbean,Upper middle income,2022,14.3,No stress,Agriculture,70.8,178781,1678.0,False,False,False,0,Imputed,0
+HTI,Haiti,Latin America & Caribbean,Lower middle income,2022,13.38,No stress,Agriculture,83.4,11503606,1130.7,False,False,False,0,Imputed,0
+MRT,Mauritania,Sub-Saharan Africa,Lower middle income,2022,13.25,No stress,Agriculture,90.6,4875637,82.0,False,True,False,0,Estimated,0
+EST,Estonia,Europe & Central Asia,High income,2022,13.05,No stress,Industry,94.2,1348840,9422.9,False,False,False,0,Country reported,0
+TZA,Tanzania,Sub-Saharan Africa,Lower middle income,2022,12.96,No stress,Agriculture,89.4,64711821,1298.1,False,False,False,0,Imputed,0
+MDA,Moldova,Europe & Central Asia,Upper middle income,2022,12.41,No stress,Industry,73.1,2528654,640.7,False,True,False,0,Imputed,0
+JAM,Jamaica,Latin America & Caribbean,Upper middle income,2022,12.38,No stress,Services & municipal,73.4,2839144,3812.1,False,False,False,0,Imputed,0
+PRT,Portugal,Europe & Central Asia,High income,2022,12.32,No stress,Agriculture,55.4,10434332,3641.8,False,False,False,0,Imputed,0
+SLV,El Salvador,Latin America & Caribbean,Upper middle income,2022,12.09,No stress,Agriculture,72.8,6280319,2488.7,False,False,False,0,Country reported,0
+URY,Uruguay,Latin America & Caribbean,High income,2022,12.05,No stress,Agriculture,77.2,3390913,27190.3,False,False,False,0,Country reported,0
+KEN,Kenya,Sub-Saharan Africa,Lower middle income,2022,11.28,No stress,Agriculture,84.2,54252461,381.5,False,True,False,0,Country reported,0
+ERI,Eritrea,Sub-Saharan Africa,Low income,2022,11.18,No stress,Agriculture,94.5,3409447,821.2,False,True,False,0,Imputed,0
+NER,Niger,Sub-Saharan Africa,Low income,2022,11.02,No stress,Agriculture,91.0,25311973,138.3,False,True,False,0,Imputed,0
+ARG,Argentina,Latin America & Caribbean,Upper middle income,2022,10.46,No stress,Agriculture,73.9,45407904,6430.6,False,False,False,0,Imputed,0
+BDI,Burundi,Sub-Saharan Africa,Low income,2022,10.19,No stress,Agriculture,79.3,13321097,755.2,False,True,False,0,Estimated,0
+DMA,Dominica,Latin America & Caribbean,Upper middle income,2022,10.0,No stress,Services & municipal,95.0,66826,2992.8,False,False,False,0,Imputed,0
+MDV,Maldives,South Asia,Upper middle income,2022,9.62,No stress,Services & municipal,94.9,524106,57.2,False,True,False,0,Imputed,0
+CHL,Chile,Latin America & Caribbean,High income,2022,8.98,No stress,Agriculture,90.9,19553036,45261.5,False,False,False,0,Estimated,0
+AUT,Austria,Europe & Central Asia,High income,2022,8.68,No stress,Industry,70.4,9041851,6082.8,False,False,False,0,Imputed,0
+ZMB,Zambia,Sub-Saharan Africa,Lower middle income,2022,8.44,No stress,Agriculture,78.2,20152938,3979.6,False,False,False,0,Country reported,0
+NPL,Nepal,South Asia,Lower middle income,2022,8.31,No stress,Agriculture,98.2,29715436,6669.9,False,False,False,0,Estimated,0
+HUN,Hungary,Europe & Central Asia,High income,2022,8.11,No stress,Industry,75.7,9605074,624.7,False,True,False,0,Country reported,0
+IRL,Ireland,Europe & Central Asia,High income,2022,8.05,No stress,Services & municipal,67.7,5212836,9399.9,False,False,False,0,Country reported,0
+NZL,New Zealand,East Asia & Pacific,High income,2022,8.05,No stress,Agriculture,65.0,5081700,64348.5,False,False,False,0,Imputed,0
+VCT,St. Vincent and the Grenadines,Latin America & Caribbean,Upper middle income,2022,7.9,No stress,Services & municipal,100.0,102046,980.0,False,True,False,0,Imputed,0
+ROU,Romania,Europe & Central Asia,High income,2022,7.63,No stress,Industry,48.4,19048502,2224.8,False,False,False,0,Country reported,0
+VEN,"Venezuela, RB",Latin America & Caribbean,Lower middle income,2022,7.54,No stress,Agriculture,73.9,28213017,28532.9,False,False,False,0,Estimated,0
+FIN,Finland,Europe & Central Asia,High income,2022,7.11,No stress,Industry,46.4,5556106,19258.1,False,False,False,0,Imputed,0
+GRD,Grenada,Latin America & Caribbean,Upper middle income,2022,7.05,No stress,Services & municipal,85.1,116913,1710.7,False,False,False,0,Imputed,0
+SGP,Singapore,East Asia & Pacific,High income,2022,7.04,No stress,Services & municipal,54.7,5637022,106.4,False,True,False,0,Estimated,0
+RWA,Rwanda,Sub-Saharan Africa,Low income,2022,6.55,No stress,Agriculture,60.2,13651030,695.9,False,True,False,0,Imputed,0
+CHE,Switzerland,Europe & Central Asia,High income,2022,6.5,No stress,Services & municipal,53.7,8777088,4602.9,False,False,False,0,Imputed,0
+DJI,Djibouti,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,2022,6.33,No stress,Services & municipal,84.2,1137096,263.8,False,True,False,0,Imputed,0
+UKR,Ukraine,Europe & Central Asia,Upper middle income,2022,6.3,No stress,Industry,44.8,41048766,1342.3,False,False,False,0,Country reported,0
+CRI,Costa Rica,Latin America & Caribbean,High income,2022,5.88,No stress,Agriculture,60.7,5081765,22236.4,False,False,False,0,Imputed,0
+UGA,Uganda,Sub-Saharan Africa,Low income,2022,5.83,No stress,Services & municipal,51.5,47312719,824.3,False,True,False,0,Imputed,0
+MMR,Myanmar,East Asia & Pacific,Lower middle income,2022,5.8,No stress,Agriculture,88.6,53756787,18654.4,False,False,False,0,Imputed,0
+GTM,Guatemala,Latin America & Caribbean,Upper middle income,2022,5.74,No stress,Agriculture,56.8,17847877,6118.4,False,False,False,0,Estimated,0
+SRB,Serbia,Europe & Central Asia,Upper middle income,2022,5.74,No stress,Industry,77.9,6664449,1261.5,False,False,False,0,Country reported,0
+BGD,Bangladesh,South Asia,Lower middle income,2022,5.72,No stress,Agriculture,87.9,169384897,619.9,False,True,False,0,Imputed,0
+SVN,Slovenia,Europe & Central Asia,High income,2022,5.59,No stress,Industry,78.0,2112076,8839.6,False,False,False,0,Country reported,0
+CIV,Cote d'Ivoire,Sub-Saharan Africa,Lower middle income,2022,5.09,No stress,Agriculture,51.7,30395002,2528.0,False,False,False,0,Imputed,0
+ALB,Albania,Europe & Central Asia,Upper middle income,2022,4.79,No stress,Agriculture,71.0,2451636,10972.3,False,False,False,0,Country reported,0
+LAO,Lao PDR,East Asia & Pacific,Lower middle income,2022,4.79,No stress,Agriculture,96.0,7559007,25188.5,False,False,False,0,Estimated,0
+AUS,Australia,East Asia & Pacific,High income,2022,4.67,No stress,Agriculture,64.5,26018721,18909.5,False,False,False,0,Country reported,0
+BLR,Belarus,Europe & Central Asia,Upper middle income,2022,4.66,No stress,Services & municipal,42.5,9228071,3684.4,False,False,False,0,Country reported,0
+HND,Honduras,Latin America & Caribbean,Lower middle income,2022,4.62,No stress,Agriculture,73.4,10463872,8664.1,False,False,False,0,Imputed,0
+MNG,Mongolia,East Asia & Pacific,Upper middle income,2022,4.53,No stress,Agriculture,54.3,3433748,10134.7,False,False,False,0,Country reported,0
+TCD,Chad,Sub-Saharan Africa,Low income,2022,4.29,No stress,Agriculture,76.5,18455316,812.8,False,True,False,0,Imputed,0
+BMU,Bermuda,North America,High income,2022,4.24,No stress,Services & municipal,87.7,64749,,False,False,False,0,Imputed,0
+SSD,South Sudan,Sub-Saharan Africa,Low income,2022,4.23,No stress,Agriculture,36.4,11021177,2359.1,False,False,False,0,Imputed,0
+GEO,Georgia,Europe & Central Asia,Upper middle income,2022,4.21,No stress,Services & municipal,39.0,3712502,15657.9,False,False,False,0,Country reported,0
+MWI,Malawi,Sub-Saharan Africa,Low income,2022,4.11,No stress,Agriculture,85.9,20568728,784.7,False,True,False,0,Estimated,0
+LUX,Luxembourg,Europe & Central Asia,High income,2022,3.96,No stress,Services & municipal,91.2,653103,1531.2,False,False,False,0,Estimated,0
+SUR,Suriname,Latin America & Caribbean,Upper middle income,2022,3.95,No stress,Agriculture,70.1,623164,158866.7,False,False,False,0,Imputed,0
+RUS,Russian Federation,Europe & Central Asia,High income,2022,3.92,No stress,Industry,44.9,144236933,29895.3,False,False,False,0,Country reported,0
+CAN,Canada,North America,High income,2022,3.72,No stress,Industry,75.8,38950132,73170.5,False,False,False,0,Imputed,0
+COL,Colombia,Latin America & Caribbean,Upper middle income,2022,3.66,No stress,Agriculture,83.6,51737944,41458.9,False,False,False,0,Country reported,0
+PER,Peru,Latin America & Caribbean,Upper middle income,2022,3.58,No stress,Agriculture,87.4,33475438,49021.0,False,False,False,0,Country reported,0
+SWE,Sweden,Europe & Central Asia,High income,2022,3.58,No stress,Industry,61.5,10486941,16306.0,False,False,False,0,Imputed,0
+BRN,Brunei Darussalam,East Asia & Pacific,High income,2022,3.47,No stress,Services & municipal,164.6,455370,18666.1,False,False,False,0,Imputed,0
+MYS,Malaysia,East Asia & Pacific,Upper middle income,2022,3.44,No stress,Agriculture,45.6,34695493,16716.9,False,False,False,0,Imputed,0
+TGO,Togo,Sub-Saharan Africa,Lower middle income,2022,3.39,No stress,Services & municipal,63.1,8068616,1425.3,False,False,False,0,Estimated,0
+ATG,Antigua and Barbuda,Latin America & Caribbean,High income,2022,3.15,No stress,Services & municipal,62.5,92840,560.1,False,True,False,0,Imputed,0
+LSO,Lesotho,Sub-Saharan Africa,Lower middle income,2022,2.57,No stress,Industry,45.5,2286110,2287.7,False,False,False,0,Estimated,0
+SVK,Slovak Republic,Europe & Central Asia,High income,2022,2.43,No stress,Services & municipal,54.3,5431752,2319.7,False,False,False,0,Country reported,0
+BWA,Botswana,Sub-Saharan Africa,Upper middle income,2022,2.23,No stress,Services & municipal,60.5,2439892,983.7,False,True,False,0,Country reported,0
+NIC,Nicaragua,Latin America & Caribbean,Lower middle income,2022,2.22,No stress,Agriculture,85.1,6730654,23208.7,False,False,False,0,Estimated,0
+GMB,"Gambia, The",Sub-Saharan Africa,Low income,2022,2.21,No stress,Services & municipal,40.7,2636470,1137.9,False,False,False,0,Estimated,0
+LTU,Lithuania,Europe & Central Asia,High income,2022,2.17,No stress,Services & municipal,45.6,2831639,5459.7,False,False,False,0,Estimated,0
+NOR,Norway,Europe & Central Asia,High income,2022,2.04,No stress,Industry,39.7,5457127,70000.2,False,False,False,0,Estimated,0
+STP,Sao Tome and Principe,Sub-Saharan Africa,Lower middle income,2022,1.88,No stress,Agriculture,62.2,226305,9633.0,False,False,False,0,Imputed,0
+AGO,Angola,Sub-Saharan Africa,Lower middle income,2022,1.87,No stress,Services & municipal,45.5,35635029,4153.2,False,False,False,0,Imputed,0
+PRY,Paraguay,Latin America & Caribbean,Upper middle income,2022,1.84,No stress,Agriculture,78.3,6760464,17306.5,False,False,False,0,Imputed,0
+MOZ,Mozambique,Sub-Saharan Africa,Low income,2022,1.75,No stress,Agriculture,73.1,32656246,3071.4,False,False,False,0,Imputed,0
+CMR,Cameroon,Sub-Saharan Africa,Lower middle income,2022,1.56,No stress,Agriculture,67.9,27632771,9879.6,False,False,False,0,Estimated,0
+HRV,Croatia,Europe & Central Asia,High income,2022,1.56,No stress,Industry,47.4,3855641,9777.9,False,False,False,0,Country reported,0
+BRA,Brazil,Latin America & Caribbean,Upper middle income,2022,1.5,No stress,Agriculture,60.7,210306415,26917.9,False,False,False,0,Country reported,0
+GNB,Guinea-Bissau,Sub-Saharan Africa,Low income,2022,1.5,No stress,Agriculture,75.3,2105529,7599.0,False,False,False,0,Imputed,0
+BTN,Bhutan,South Asia,Lower middle income,2022,1.41,No stress,Agriculture,94.3,780914,99883.0,False,False,False,0,Imputed,0
+GIN,Guinea,Sub-Saharan Africa,Lower middle income,2022,1.37,No stress,Agriculture,67.2,14055137,16079.5,False,False,False,0,Imputed,0
+BFA,Burkina Faso,Sub-Saharan Africa,Low income,2022,1.28,No stress,Agriculture,51.6,22509038,555.3,False,True,False,0,Imputed,0
+ECU,Ecuador,Latin America & Caribbean,Upper middle income,2022,1.14,No stress,Agriculture,81.6,17823897,24820.6,False,False,False,0,Country reported,0
+KHM,Cambodia,East Asia & Pacific,Lower middle income,2022,1.04,No stress,Agriculture,93.3,17201724,7010.9,False,False,False,0,Imputed,0
+LVA,Latvia,Europe & Central Asia,High income,2022,1.02,No stress,Services & municipal,50.0,1879383,9013.6,False,False,False,0,Country reported,0
+BEN,Benin,Sub-Saharan Africa,Lower middle income,2022,0.98,No stress,Services & municipal,61.2,13759501,748.6,False,True,False,0,Imputed,0
+PAN,Panama,Latin America & Caribbean,High income,2022,0.9,No stress,Services & municipal,62.2,4400773,31040.0,False,False,False,0,Imputed,0
+COM,Comoros,Sub-Saharan Africa,Lower middle income,2022,0.83,No stress,Services & municipal,48.2,834188,1438.5,False,False,False,0,Imputed,0
+FJI,Fiji,East Asia & Pacific,Upper middle income,2022,0.56,No stress,Agriculture,58.9,919422,31052.1,False,False,False,0,Country reported,0
+GHA,Ghana,Sub-Saharan Africa,Lower middle income,2022,0.55,No stress,Agriculture,72.7,33149152,914.1,False,True,False,0,Country reported,0
+GAB,Gabon,Sub-Saharan Africa,Upper middle income,2022,0.5,No stress,Services & municipal,62.0,2430747,67469.0,False,False,False,0,Imputed,0
+SLE,Sierra Leone,Sub-Saharan Africa,Low income,2022,0.5,No stress,Services & municipal,52.0,8276807,19331.1,False,False,False,0,Imputed,0
+ISL,Iceland,Europe & Central Asia,High income,2022,0.39,No stress,Industry,71.8,382003,445022.7,False,False,False,0,Imputed,0
+CAF,Central African Republic,Sub-Saharan Africa,Low income,2022,0.34,No stress,Services & municipal,82.4,5098039,27657.7,False,False,False,0,Imputed,0
+GUY,Guyana,Latin America & Caribbean,High income,2022,0.31,No stress,Agriculture,93.5,821637,293316.9,False,False,False,0,Imputed,0
+NAM,Namibia,Sub-Saharan Africa,Lower middle income,2022,0.31,No stress,Agriculture,71.0,2889662,2131.7,False,False,False,0,Estimated,0
+LBR,Liberia,Sub-Saharan Africa,Low income,2022,0.26,No stress,Services & municipal,57.7,5373294,37221.1,False,False,False,0,Estimated,0
+COD,"Congo, Dem. Rep.",Sub-Saharan Africa,Low income,2022,0.23,No stress,Services & municipal,65.2,102396968,8789.3,False,False,False,0,Imputed,0
+BOL,Bolivia,Latin America & Caribbean,Lower middle income,2022,0.2,No stress,Agriculture,90.0,12077154,25130.1,False,False,False,0,Imputed,0
+GNQ,Equatorial Guinea,Sub-Saharan Africa,Upper middle income,2022,0.18,No stress,Services & municipal,83.3,1803545,14416.1,False,False,False,0,Estimated,0
+PNG,Papua New Guinea,East Asia & Pacific,Lower middle income,2022,0.13,No stress,Services & municipal,61.5,10203169,78505.0,False,False,False,0,Imputed,0
+BLZ,Belize,Latin America & Caribbean,Upper middle income,2022,0.12,No stress,Agriculture,66.7,402733,37891.1,False,False,False,0,Imputed,0
+COG,"Congo, Rep.",Sub-Saharan Africa,Lower middle income,2022,0.03,No stress,Services & municipal,66.7,6035104,36784.8,False,False,False,0,Imputed,0

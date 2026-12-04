@@ -1,0 +1,41 @@
+Year (latest with both UN stress and WB renewable water): 2022
+PostgreSQL countries: 217   MongoDB countries: 179   joined on country_code: 178
+In MongoDB but not PostgreSQL: REU
+
+Countries at high/critical stress (>75%), most people first:
+country                          region                stress % driver                  share  pop (M)  m3/person double  data
+Pakistan                         Middle East, North A     110.0 Agriculture             94.0%    243.7      225.7    yes  Country reported
+Egypt, Arab Rep.                 Middle East, North A     112.9 Agriculture             79.2%    112.6        8.9    yes  Estimated
+Iran, Islamic Rep.               Middle East, North A      80.4 Agriculture             92.2%     89.5     1435.4         Imputed
+Korea, Rep.                      East Asia & Pacific       85.2 Agriculture             58.9%     51.7     1255.0         Imputed
+Sudan                            Sub-Saharan Africa       118.7 Agriculture             96.2%     49.4       81.0    yes  Imputed
+Algeria                          Middle East, North A     144.8 Agriculture             67.4%     45.5      247.3    yes  Country reported
+Yemen, Rep.                      Middle East, North A     281.5 Agriculture             90.7%     38.2       54.9    yes  Imputed
+Uzbekistan                       Europe & Central Asi     123.0 Agriculture             92.1%     34.9      467.7    yes  Country reported
+Saudi Arabia                     Middle East, North A     974.2 Agriculture             81.6%     32.2       74.6    yes  Imputed
+Syrian Arab Republic             Middle East, North A     124.4 Agriculture             87.5%     22.5      317.5    yes  Estimated
+Sri Lanka                        South Asia                90.8 Agriculture             87.4%     22.2     2380.4         Imputed
+Tunisia                          Middle East, North A      94.5 Agriculture             74.6%     12.1      346.1    yes  Country reported
+Jordan                           Middle East, North A     105.2 Agriculture             51.6%     11.3       60.6    yes  Country reported
+United Arab Emirates             Middle East, North A    1668.7 Services & municipal    51.8%     10.1       14.9    yes  Country reported
+Israel                           Middle East, North A     129.7 Agriculture             46.6%      9.6                    Country reported
+Turkmenistan                     Europe & Central Asi     135.2 Agriculture             92.8%      7.2      194.3    yes  Imputed
+Libya                            Middle East, North A     817.1 Agriculture             83.2%      7.2       96.9    yes  Imputed
+Oman                             Middle East, North A     116.7 Agriculture             80.8%      4.7      296.0    yes  Imputed
+Kuwait                           Middle East, North A    3850.5 Agriculture             62.3%      4.6        0.0    yes  Estimated
+Qatar                            Middle East, North A     431.0 Services & municipal    62.4%      2.7       21.1    yes  Country reported
+Bahrain                          Middle East, North A     152.5 Services & municipal    63.4%      1.5        2.6    yes  Estimated
+Eswatini                         Sub-Saharan Africa        77.6 Agriculture             94.2%      1.2     2165.9         Estimated
+Barbados                         Latin America & Cari      87.5 Agriculture             67.7%      0.3      283.4    yes  Imputed
+
+By region:
+  Middle East, North Africa, Afghanistan & Pakistan   16/23  countries,   647.9 M people (82.8% of region, 79.5% of all exposed), driver: Agriculture, country-reported: 43.5%
+  East Asia & Pacific                                  1/20  countries,    51.7 M people (2.2% of region, 6.3% of all exposed), driver: Agriculture, country-reported: 35.0%
+  Sub-Saharan Africa                                   2/47  countries,    50.6 M people (4.1% of region, 6.2% of all exposed), driver: Agriculture, country-reported: 17.0%
+  Europe & Central Asia                                2/46  countries,    42.2 M people (4.6% of region, 5.2% of all exposed), driver: Agriculture, country-reported: 63.0%
+  South Asia                                           1/6   countries,    22.2 M people (1.3% of region, 2.7% of all exposed), driver: Agriculture, country-reported: 0.0%
+  Latin America & Caribbean                            1/33  countries,     0.3 M people (0.0% of region, 0.0% of all exposed), driver: Agriculture, country-reported: 21.2%
+  North America                                        0/3   countries,     0.0 M people (0.0% of region, 0.0% of all exposed), driver: -, country-reported: 0.0%
+
+Total: 23 countries and 815 M people at high/critical stress; 18 countries also below 1,000 m3/person.
+Wrote integration/outputs/country_risk.csv (178 rows) and integration/outputs/region_risk.csv (7 rows).

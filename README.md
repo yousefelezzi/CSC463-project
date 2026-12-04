@@ -2,7 +2,7 @@
 
 **Guiding question: Which sectors and regions are most at risk of water stress?**
 
-This branch contains Phase 1 (raw data, profiles, a reproducible Python cleaning script, a cleaning log, before/after evidence, and clean CSV/JSON files) and Phase 2 (a PostgreSQL schema, load script, analytical queries and Power BI views in `sql/`) and Phase 3 (a MongoDB document schema, pymongo import, queries and an index demo in `mongodb/`). Later phases will add the SQL vs MongoDB comparison and build a Power BI dashboard.
+This branch contains Phase 1 (raw data, profiles, a reproducible Python cleaning script, a cleaning log, before/after evidence, and clean CSV/JSON files) and Phase 2 (a PostgreSQL schema, load script, analytical queries and Power BI views in `sql/`) and Phase 3 (a MongoDB document schema, pymongo import, queries and an index demo in `mongodb/`). Phase 4 (`integration/`) links the two stores on `country_code` and compares them. Phase 5 will build the Power BI dashboard.
 
 ## Reproduce Phase 1
 
@@ -45,6 +45,17 @@ mongosh "mongodb://localhost:27017" --quiet mongodb/indexes.js
 
 See [`mongodb/README.md`](mongodb/README.md) for the 9 queries, the index and `explain()` results, and Atlas connection options. The document schema and embed vs reference reasoning are in [`mongodb/schema.md`](mongodb/schema.md).
 
+## Reproduce Phase 4 (integration)
+
+Run after Phases 2 and 3, with both databases running:
+
+```bash
+python -m pip install -r integration/requirements.txt
+python integration/combine.py
+```
+
+It joins one PostgreSQL result (World Bank population and renewable water) with one MongoDB result (UN stress, dominant sector and data quality) on `country_code`, and writes `integration/outputs/country_risk.csv` and `region_risk.csv` for Power BI. See [`integration/README.md`](integration/README.md). The 1-page SQL vs MongoDB comparison is [`integration/comparison.md`](integration/comparison.md).
+
 ## Sources and acquisition
 
 The raw files were supplied in the local `water-project.zip` archive and copied without changing their contents. macOS `.DS_Store` and `__MACOSX` files are excluded. The original download time was not recorded. World Bank CSV headers give an update date of **2026-11-11**, which is not a claimed acquisition date. `cleaning/reports/raw_manifest.json` records source file SHA-256 hashes and sizes.
@@ -74,6 +85,7 @@ The **20,016 actual UN records alone** exceed the 10,000-record requirement. Wid
 | `tests/test_cleaning.py` | Edge cases, source preservation, reproducibility and output integrity checks |
 | `sql/` | Phase 2: `schema.sql`, `load.sql`, `queries.sql`, ER diagram, saved query outputs |
 | `mongodb/` | Phase 3: `schema.md`, `import.py`, `queries.js`, `indexes.js`, saved outputs |
+| `integration/` | Phase 4: `combine.py`, `comparison.md`, combined CSVs for Power BI |
 
 ## Cleaning decisions
 
