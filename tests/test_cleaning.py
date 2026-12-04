@@ -12,7 +12,7 @@ from cleaning.clean import ROOT, SHARES, deduplicate, flag_outliers, parse_value
 
 def hashes(directory):
     return {p.relative_to(directory).as_posix(): hashlib.sha256(p.read_bytes()).hexdigest()
-            for p in directory.rglob("*") if p.is_file()}
+            for p in directory.rglob("*") if p.is_file() and p.name != ".DS_Store"}
 
 
 class TransformTests(unittest.TestCase):

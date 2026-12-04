@@ -2,7 +2,7 @@
 
 **Guiding question: Which sectors and regions are most at risk of water stress?**
 
-This branch contains Phase 1 (raw data, profiles, a reproducible Python cleaning script, a cleaning log, before/after evidence, and clean CSV/JSON files) and Phase 2 (a PostgreSQL schema, load script, analytical queries and Power BI views in `sql/`). Later phases will load the nested data into MongoDB and build a Power BI dashboard.
+This branch contains Phase 1 (raw data, profiles, a reproducible Python cleaning script, a cleaning log, before/after evidence, and clean CSV/JSON files) and Phase 2 (a PostgreSQL schema, load script, analytical queries and Power BI views in `sql/`) and Phase 3 (a MongoDB document schema, pymongo import, queries and an index demo in `mongodb/`). Later phases will add the SQL vs MongoDB comparison and build a Power BI dashboard.
 
 ## Reproduce Phase 1
 
@@ -32,6 +32,19 @@ psql -d water -v ON_ERROR_STOP=1 -f sql/queries.sql
 
 See [`sql/README.md`](sql/README.md) for the table mapping, the 12 queries and what each one shows, and the Power BI views. The ER diagram is in [`sql/er_diagram.md`](sql/er_diagram.md).
 
+## Reproduce Phase 3 (MongoDB)
+
+Requires MongoDB 6.0+ (local Community Server or a free Atlas cluster) and `mongosh`. Run from the repository root after Phase 1:
+
+```bash
+python -m pip install -r mongodb/requirements.txt
+python mongodb/import.py
+mongosh "mongodb://localhost:27017" --quiet mongodb/queries.js
+mongosh "mongodb://localhost:27017" --quiet mongodb/indexes.js
+```
+
+See [`mongodb/README.md`](mongodb/README.md) for the 9 queries, the index and `explain()` results, and Atlas connection options. The document schema and embed vs reference reasoning are in [`mongodb/schema.md`](mongodb/schema.md).
+
 ## Sources and acquisition
 
 The raw files were supplied in the local `water-project.zip` archive and copied without changing their contents. macOS `.DS_Store` and `__MACOSX` files are excluded. The original download time was not recorded. World Bank CSV headers give an update date of **2026-11-11**, which is not a claimed acquisition date. `cleaning/reports/raw_manifest.json` records source file SHA-256 hashes and sizes.
@@ -60,6 +73,7 @@ The **20,016 actual UN records alone** exceed the 10,000-record requirement. Wid
 | `cleaning/reports/summary.json` | Dataset totals and coverage |
 | `tests/test_cleaning.py` | Edge cases, source preservation, reproducibility and output integrity checks |
 | `sql/` | Phase 2: `schema.sql`, `load.sql`, `queries.sql`, ER diagram, saved query outputs |
+| `mongodb/` | Phase 3: `schema.md`, `import.py`, `queries.js`, `indexes.js`, saved outputs |
 
 ## Cleaning decisions
 
@@ -110,4 +124,4 @@ Questions for later phases:
 
 ## Assistance disclosure
 
-Codex AI assisted with implementing and documenting the Phase 1 pipeline and validation tests. Team members should review the code, explain the cleaning choices, and record their actual contributions before submission. No team membership or signatures are fabricated.
+Codex AI assisted with implementing and documenting the Phase 1 pipeline and validation tests. Claude Code (Anthropic) assisted with checking the repository against the project specification and with fixing cross-platform line endings in the cleaning outputs. **TODO (team): state which AI tools, if any, were used for Phases 2 and 3, and how.** Team members should review the code, explain the cleaning choices, and record their actual contributions before submission. No team membership or signatures are fabricated.

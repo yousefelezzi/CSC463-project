@@ -41,7 +41,7 @@ UN_ONLY = {"254": "GUF", "638": "REU"}
 
 
 def write_json(path, value):
-    path.write_text(json.dumps(value, ensure_ascii=False, indent=2, allow_nan=False) + "\n", encoding="utf-8")
+    path.write_text(json.dumps(value, ensure_ascii=False, indent=2, allow_nan=False) + "\n", encoding="utf-8", newline="\n")
 
 
 def profile(frame, name, stage):
@@ -243,16 +243,16 @@ def run(raw, output, reports):
     record("un_outliers", "Extreme stress ratios", "Flag within activity using 1.5 IQR; retain values", un.outlier_iqr.sum(),
            "High stress is central to the guiding question", 0, int(un.outlier_iqr.sum()), "outliers explicitly flagged")
 
-    countries.sort_values("country_code").to_csv(output / "countries.csv", index=False)
+    countries.sort_values("country_code").to_csv(output / "countries.csv", index=False, lineterminator="\n")
     water = water.sort_values(["country_code", "year", "indicator_code"])
-    water.to_csv(output / "world_bank_observations.csv", index=False)
+    water.to_csv(output / "world_bank_observations.csv", index=False, lineterminator="\n")
     un = un.sort_values(["country_code", "year", "activity_code", "reporting_type"])
-    un.to_csv(output / "un_water_stress.csv", index=False)
-    pd.DataFrame(aggregate_rows).to_csv(output / "un_aggregates.csv", index=False)
-    pd.DataFrame(area_rows.values()).sort_values("un_area_code").to_csv(output / "country_crosswalk.csv", index=False)
+    un.to_csv(output / "un_water_stress.csv", index=False, lineterminator="\n")
+    pd.DataFrame(aggregate_rows).to_csv(output / "un_aggregates.csv", index=False, lineterminator="\n")
+    pd.DataFrame(area_rows.values()).sort_values("un_area_code").to_csv(output / "country_crosswalk.csv", index=False, lineterminator="\n")
     panel = water.pivot(index=["country_code", "year"], columns="indicator_code", values="value").rename(columns={k: v[0] for k, v in INDICATORS.items()}).reset_index()
     panel = panel.merge(countries[["country_code", "country_name", "region", "income_level"]], on="country_code", validate="many_to_one")
-    panel.to_csv(output / "country_year.csv", index=False)
+    panel.to_csv(output / "country_year.csv", index=False, lineterminator="\n")
     # Nested source dimensions, attributes and footnotes remain available for MongoDB.
     docs = []
     for row in un.to_dict("records"):
@@ -263,9 +263,9 @@ def run(raw, output, reports):
     write_json(output / "un_water_stress.json", docs)
     for frame, name in [(water, "world_bank_observations"), (un, "un_water_stress"), (panel, "country_year")]:
         profiles += profile(frame, name, "clean")
-    pd.DataFrame(profiles).to_csv(reports / "data_profile.csv", index=False)
-    pd.DataFrame(log).to_csv(reports / "cleaning_log.csv", index=False)
-    pd.DataFrame(evidence).to_csv(reports / "before_after.csv", index=False)
+    pd.DataFrame(profiles).to_csv(reports / "data_profile.csv", index=False, lineterminator="\n")
+    pd.DataFrame(log).to_csv(reports / "cleaning_log.csv", index=False, lineterminator="\n")
+    pd.DataFrame(evidence).to_csv(reports / "before_after.csv", index=False, lineterminator="\n")
     write_json(reports / "raw_manifest.json", manifest)
     summary = dict(raw_un_records=len(un_raw), raw_wb_country_indicator_rows=wb_wide_rows,
                    raw_wb_year_cells=wb_wide_rows * len(years), clean_countries=len(countries),
@@ -285,7 +285,7 @@ def run(raw, output, reports):
     text += ["", "## Interpretation", "", "The UN and World Bank are two distribution sources, but water indicators may share FAO/AQUASTAT origins. They are not independent measurements. Do not concatenate their stress values and count both as distinct evidence.",
              "", "The country-year panel uses exact years only. Empty fields remain unavailable. Sector withdrawal shares and sector contributions to water stress have different denominators. UN aggregate rows are exported separately and must not be summed with country observations.",
              "", "IQR flags identify review candidates across global distributions, not measurement errors. Country-level change analysis should use matched reporting years. Precipitation coverage and repeated values require care before interpreting annual changes.", ""]
-    (reports / "report.md").write_text("\n".join(text), encoding="utf-8")
+    (reports / "report.md").write_text("\n".join(text), encoding="utf-8", newline="\n")
     print(json.dumps(summary, indent=2))
     return summary
 
