@@ -1,0 +1,70 @@
+Query: db.stress.find({"year":2023,"total_stress_pct":{"$gt":75}}).sort({"total_stress_pct":-1})
+
+[
+  {
+    run: '1) before index',
+    winning_plan: 'SORT <- COLLSCAN',
+    nReturned: 23,
+    totalKeysExamined: 0,
+    totalDocsExamined: 4368,
+    executionTimeMillis: 6
+  },
+  {
+    run: '2) after index',
+    winning_plan: 'FETCH <- IXSCAN(year_1_total_stress_pct_-1)',
+    nReturned: 23,
+    totalKeysExamined: 23,
+    totalDocsExamined: 23,
+    executionTimeMillis: 1
+  }
+]
+
+Documents examined: 4368 -> 23 (190x fewer).
+
+Indexes now on stress:
+[
+  {
+    name: '_id_',
+    key: {
+      _id: 1
+    },
+    unique: false
+  },
+  {
+    name: 'country_code_1_year_1',
+    key: {
+      country_code: 1,
+      year: 1
+    },
+    unique: true
+  },
+  {
+    name: 'year_1_total_stress_pct_-1',
+    key: {
+      year: 1,
+      total_stress_pct: -1
+    },
+    unique: false
+  }
+]
+Indexes on countries:
+[
+  {
+    name: '_id_',
+    key: {
+      _id: 1
+    }
+  },
+  {
+    name: 'capital_location_2dsphere',
+    key: {
+      'capital.location': '2dsphere'
+    }
+  },
+  {
+    name: 'region_1',
+    key: {
+      region: 1
+    }
+  }
+]

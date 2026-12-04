@@ -1,0 +1,6 @@
+Connected to MongoDB 9.0.8, database 'water'
+countries:    219  (expected 219)
+stress:     4,368  (expected 4,368 country-year documents)
+readings:  17,232  (expected 17,232 embedded sector readings)
+stress documents with no matching country: 0
+Import OK

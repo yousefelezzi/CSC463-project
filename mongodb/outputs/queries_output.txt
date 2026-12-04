@@ -1,0 +1,802 @@
+
+==============================================================================
+M1  High/critical stress in 2023 that agriculture alone does not explain
+Matches: 8 countries. These need action beyond irrigation (municipal and industrial demand).
+------------------------------------------------------------------------------
+[
+  {
+    country_code: 'BHR',
+    country_name: 'Bahrain',
+    total_stress_pct: 152.5,
+    stress_level: {
+      name: 'Critical'
+    }
+  },
+  {
+    country_code: 'ISR',
+    country_name: 'Israel',
+    total_stress_pct: 119.58,
+    stress_level: {
+      name: 'Critical'
+    }
+  },
+  {
+    country_code: 'JOR',
+    country_name: 'Jordan',
+    total_stress_pct: 105.2,
+    stress_level: {
+      name: 'Critical'
+    }
+  },
+  {
+    country_code: 'TUN',
+    country_name: 'Tunisia',
+    total_stress_pct: 97.05,
+    stress_level: {
+      name: 'High'
+    }
+  },
+  {
+    country_code: 'BRB',
+    country_name: 'Barbados',
+    total_stress_pct: 87.5,
+    stress_level: {
+      name: 'High'
+    }
+  },
+  {
+    country_code: 'KOR',
+    country_name: 'Korea, Rep.',
+    total_stress_pct: 85.22,
+    stress_level: {
+      name: 'High'
+    }
+  },
+  {
+    country_code: 'IRN',
+    country_name: 'Iran, Islamic Rep.',
+    total_stress_pct: 80.43,
+    stress_level: {
+      name: 'High'
+    }
+  },
+  {
+    country_code: 'SWZ',
+    country_name: 'Eswatini',
+    total_stress_pct: 77.56,
+    stress_level: {
+      name: 'High'
+    }
+  }
+]
+
+==============================================================================
+M2  Top 10 most water-stressed countries in 2023, with sector breakdown
+Sorted by total stress, highest first. Values are percent of renewable freshwater withdrawn.
+------------------------------------------------------------------------------
+[
+  {
+    country_name: 'Kuwait',
+    total_stress_pct: 3850.5,
+    stress_level: {
+      name: 'Critical'
+    },
+    sectors: [
+      {
+        sector: 'All sectors',
+        value: 3850.5
+      },
+      {
+        sector: 'Agriculture',
+        value: 2397.78
+      },
+      {
+        sector: 'Industry',
+        value: 71.77
+      },
+      {
+        sector: 'Services & municipal',
+        value: 1380.94
+      }
+    ]
+  },
+  {
+    country_name: 'United Arab Emirates',
+    total_stress_pct: 1437.33,
+    stress_level: {
+      name: 'Critical'
+    },
+    sectors: [
+      {
+        sector: 'All sectors',
+        value: 1437.33
+      },
+      {
+        sector: 'Agriculture',
+        value: 619.11
+      },
+      {
+        sector: 'Industry',
+        value: 10.81
+      },
+      {
+        sector: 'Services & municipal',
+        value: 807.41
+      }
+    ]
+  },
+  {
+    country_name: 'Saudi Arabia',
+    total_stress_pct: 974.17,
+    stress_level: {
+      name: 'Critical'
+    },
+    sectors: [
+      {
+        sector: 'All sectors',
+        value: 974.17
+      },
+      {
+        sector: 'Agriculture',
+        value: 794.56
+      },
+      {
+        sector: 'Industry',
+        value: 52.47
+      },
+      {
+        sector: 'Services & municipal',
+        value: 127.13
+      }
+    ]
+  },
+  {
+    country_name: 'Libya',
+    total_stress_pct: 817.14,
+    stress_level: {
+      name: 'Critical'
+    },
+    sectors: [
+      {
+        sector: 'All sectors',
+        value: 817.14
+      },
+      {
+        sector: 'Agriculture',
+        value: 679.78
+      },
+      {
+        sector: 'Industry',
+        value: 39.25
+      },
+      {
+        sector: 'Services & municipal',
+        value: 98.11
+      }
+    ]
+  },
+  {
+    country_name: 'Qatar',
+    total_stress_pct: 431.03,
+    stress_level: {
+      name: 'Critical'
+    },
+    sectors: [
+      {
+        sector: 'All sectors',
+        value: 431.03
+      },
+      {
+        sector: 'Agriculture',
+        value: 143.57
+      },
+      {
+        sector: 'Industry',
+        value: 18.54
+      },
+      {
+        sector: 'Services & municipal',
+        value: 268.93
+      }
+    ]
+  },
+  {
+    country_name: 'Yemen, Rep.',
+    total_stress_pct: 281.48,
+    stress_level: {
+      name: 'Critical'
+    },
+    sectors: [
+      {
+        sector: 'All sectors',
+        value: 281.48
+      },
+      {
+        sector: 'Agriculture',
+        value: 255.42
+      },
+      {
+        sector: 'Industry',
+        value: 5.13
+      },
+      {
+        sector: 'Services & municipal',
+        value: 20.92
+      }
+    ]
+  },
+  {
+    country_name: 'Bahrain',
+    total_stress_pct: 152.5,
+    stress_level: {
+      name: 'Critical'
+    },
+    sectors: [
+      {
+        sector: 'All sectors',
+        value: 152.5
+      },
+      {
+        sector: 'Agriculture',
+        value: 50.8
+      },
+      {
+        sector: 'Industry',
+        value: 4.95
+      },
+      {
+        sector: 'Services & municipal',
+        value: 96.75
+      }
+    ]
+  },
+  {
+    country_name: 'Algeria',
+    total_stress_pct: 144.81,
+    stress_level: {
+      name: 'Critical'
+    },
+    sectors: [
+      {
+        sector: 'All sectors',
+        value: 144.81
+      },
+      {
+        sector: 'Agriculture',
+        value: 97.65
+      },
+      {
+        sector: 'Industry',
+        value: 2.39
+      },
+      {
+        sector: 'Services & municipal',
+        value: 44.77
+      }
+    ]
+  },
+  {
+    country_name: 'Turkmenistan',
+    total_stress_pct: 135.21,
+    stress_level: {
+      name: 'Critical'
+    },
+    sectors: [
+      {
+        sector: 'All sectors',
+        value: 135.21
+      },
+      {
+        sector: 'Agriculture',
+        value: 125.41
+      },
+      {
+        sector: 'Industry',
+        value: 6.28
+      },
+      {
+        sector: 'Services & municipal',
+        value: 3.53
+      }
+    ]
+  },
+  {
+    country_name: 'Syrian Arab Republic',
+    total_stress_pct: 124.36,
+    stress_level: {
+      name: 'Critical'
+    },
+    sectors: [
+      {
+        sector: 'All sectors',
+        value: 124.36
+      },
+      {
+        sector: 'Agriculture',
+        value: 108.85
+      },
+      {
+        sector: 'Industry',
+        value: 4.57
+      },
+      {
+        sector: 'Services & municipal',
+        value: 10.94
+      }
+    ]
+  }
+]
+
+==============================================================================
+M3  How reliable is the latest data?
+E = estimated value, I = imputed value (UN SDG observation status). Invalid readings are UN 'NaN' figures.
+------------------------------------------------------------------------------
+{
+  countries_2023: 182,
+  countries_2023_total_is_estimated_or_imputed: 136,
+  country_years_with_a_footnote: 248,
+  invalid_readings: 745
+}
+
+==============================================================================
+M4  Countries per FAO stress class in 2000, 2010 and 2023
+One row per year and class, in class order.
+------------------------------------------------------------------------------
+[
+  {
+    countries: 105,
+    year: 2000,
+    stress_class: 'No stress',
+    avg_stress_pct: 7.4
+  },
+  {
+    countries: 21,
+    year: 2000,
+    stress_class: 'Low',
+    avg_stress_pct: 36.3
+  },
+  {
+    countries: 6,
+    year: 2000,
+    stress_class: 'Medium',
+    avg_stress_pct: 59.3
+  },
+  {
+    countries: 10,
+    year: 2000,
+    stress_class: 'High',
+    avg_stress_pct: 85.3
+  },
+  {
+    countries: 15,
+    year: 2000,
+    stress_class: 'Critical',
+    avg_stress_pct: 443.5
+  },
+  {
+    countries: 119,
+    year: 2010,
+    stress_class: 'No stress',
+    avg_stress_pct: 7.1
+  },
+  {
+    countries: 30,
+    year: 2010,
+    stress_class: 'Low',
+    avg_stress_pct: 35.4
+  },
+  {
+    countries: 9,
+    year: 2010,
+    stress_class: 'Medium',
+    avg_stress_pct: 61.9
+  },
+  {
+    countries: 6,
+    year: 2010,
+    stress_class: 'High',
+    avg_stress_pct: 87
+  },
+  {
+    countries: 15,
+    year: 2010,
+    stress_class: 'Critical',
+    avg_stress_pct: 356.6
+  },
+  {
+    countries: 123,
+    year: 2023,
+    stress_class: 'No stress',
+    avg_stress_pct: 6.9
+  },
+  {
+    countries: 25,
+    year: 2023,
+    stress_class: 'Low',
+    avg_stress_pct: 36.5
+  },
+  {
+    countries: 11,
+    year: 2023,
+    stress_class: 'Medium',
+    avg_stress_pct: 62.1
+  },
+  {
+    countries: 7,
+    year: 2023,
+    stress_class: 'High',
+    avg_stress_pct: 88.1
+  },
+  {
+    countries: 16,
+    year: 2023,
+    stress_class: 'Critical',
+    avg_stress_pct: 565.3
+  }
+]
+
+==============================================================================
+M5  Which sector drives stress? (countries above 25% total stress, 2023)
+avg_share_of_stress_pct = average of (sector stress / total stress) across those countries.
+------------------------------------------------------------------------------
+[
+  {
+    countries: 59,
+    max_sector_stress_pct: 2397.78,
+    most_stressed_country: 'Kuwait',
+    sector: 'Agriculture',
+    avg_share_of_stress_pct: 65.4,
+    avg_sector_stress_pct: 123.2
+  },
+  {
+    countries: 59,
+    max_sector_stress_pct: 1380.94,
+    most_stressed_country: 'Kuwait',
+    sector: 'Services & municipal',
+    avg_share_of_stress_pct: 21.9,
+    avg_sector_stress_pct: 57.6
+  },
+  {
+    countries: 59,
+    max_sector_stress_pct: 71.77,
+    most_stressed_country: 'Kuwait',
+    sector: 'Industry',
+    avg_share_of_stress_pct: 11.3,
+    avg_sector_stress_pct: 8.9
+  }
+]
+
+==============================================================================
+M6  Regions most at risk in 2023 (join stress -> countries)
+Averages are pulled up by a few extreme values (e.g. Kuwait), so read the class counts first.
+------------------------------------------------------------------------------
+[
+  {
+    countries: 23,
+    high_or_critical: 16,
+    max_stress_pct: 3850.5,
+    region: 'Middle East, North Africa, Afghanistan & Pakistan',
+    pct_high_or_critical: 69.6,
+    avg_stress_pct: 401.8
+  },
+  {
+    countries: 6,
+    high_or_critical: 1,
+    max_stress_pct: 90.79,
+    region: 'South Asia',
+    pct_high_or_critical: 16.7,
+    avg_stress_pct: 30.3
+  },
+  {
+    countries: 20,
+    high_or_critical: 1,
+    max_stress_pct: 85.22,
+    region: 'East Asia & Pacific',
+    pct_high_or_critical: 5,
+    avg_stress_pct: 17.9
+  },
+  {
+    countries: 47,
+    high_or_critical: 2,
+    max_stress_pct: 118.66,
+    region: 'Sub-Saharan Africa',
+    pct_high_or_critical: 4.3,
+    avg_stress_pct: 14.8
+  },
+  {
+    countries: 48,
+    high_or_critical: 2,
+    max_stress_pct: 135.21,
+    region: 'Europe & Central Asia',
+    pct_high_or_critical: 4.2,
+    avg_stress_pct: 24.3
+  },
+  {
+    countries: 33,
+    high_or_critical: 1,
+    max_stress_pct: 87.5,
+    region: 'Latin America & Caribbean',
+    pct_high_or_critical: 3,
+    avg_stress_pct: 12.7
+  }
+]
+
+==============================================================================
+M7  Water stress within 1,500 km of Beirut (2023)
+Matches: 17 countries, nearest first. Distance is capital to capital.
+------------------------------------------------------------------------------
+[
+  {
+    country_code: 'LBN',
+    country: 'Lebanon',
+    capital: 'Beirut',
+    distance_km: 0,
+    total_stress_pct: 58.79,
+    stress_class: 'Medium'
+  },
+  {
+    country_code: 'SYR',
+    country: 'Syrian Arab Republic',
+    capital: 'Damascus',
+    distance_km: 85,
+    total_stress_pct: 124.36,
+    stress_class: 'Critical'
+  },
+  {
+    country_code: 'JOR',
+    country: 'Jordan',
+    capital: 'Amman',
+    distance_km: 219,
+    total_stress_pct: 105.2,
+    stress_class: 'Critical'
+  },
+  {
+    country_code: 'ISR',
+    country: 'Israel',
+    distance_km: 237,
+    total_stress_pct: 119.58,
+    stress_class: 'Critical'
+  },
+  {
+    country_code: 'CYP',
+    country: 'Cyprus',
+    capital: 'Nicosia',
+    distance_km: 243,
+    total_stress_pct: 30.75,
+    stress_class: 'Low'
+  },
+  {
+    country_code: 'EGY',
+    country: 'Egypt, Arab Rep.',
+    capital: 'Cairo',
+    distance_km: 583,
+    total_stress_pct: 112.93,
+    stress_class: 'Critical'
+  },
+  {
+    country_code: 'TUR',
+    country: 'Turkiye',
+    capital: 'Ankara',
+    distance_km: 707,
+    total_stress_pct: 47.89,
+    stress_class: 'Low'
+  },
+  {
+    country_code: 'IRQ',
+    country: 'Iraq',
+    capital: 'Baghdad',
+    distance_km: 825,
+    total_stress_pct: 67.81,
+    stress_class: 'Medium'
+  },
+  {
+    country_code: 'ARM',
+    country: 'Armenia',
+    capital: 'Yerevan',
+    distance_km: 1060,
+    total_stress_pct: 61.97,
+    stress_class: 'Medium'
+  },
+  {
+    country_code: 'GRC',
+    country: 'Greece',
+    capital: 'Athens',
+    distance_km: 1156,
+    total_stress_pct: 17.74,
+    stress_class: 'No stress'
+  },
+  {
+    country_code: 'GEO',
+    country: 'Georgia',
+    capital: 'Tbilisi',
+    distance_km: 1192,
+    total_stress_pct: 4.21,
+    stress_class: 'No stress'
+  },
+  {
+    country_code: 'KWT',
+    country: 'Kuwait',
+    capital: 'Kuwait City',
+    distance_km: 1283,
+    total_stress_pct: 3850.5,
+    stress_class: 'Critical'
+  },
+  {
+    country_code: 'ROU',
+    country: 'Romania',
+    capital: 'Bucharest',
+    distance_km: 1427,
+    total_stress_pct: 7.49,
+    stress_class: 'No stress'
+  },
+  {
+    country_code: 'BGR',
+    country: 'Bulgaria',
+    capital: 'Sofia',
+    distance_km: 1446,
+    total_stress_pct: 38.84,
+    stress_class: 'Low'
+  },
+  {
+    country_code: 'AZE',
+    country: 'Azerbaijan',
+    capital: 'Baku',
+    distance_km: 1464,
+    total_stress_pct: 57.53,
+    stress_class: 'Medium'
+  },
+  {
+    country_code: 'IRN',
+    country: 'Iran, Islamic Rep.',
+    capital: 'Tehran',
+    distance_km: 1469,
+    total_stress_pct: 80.43,
+    stress_class: 'High'
+  },
+  {
+    country_code: 'SAU',
+    country: 'Saudi Arabia',
+    capital: 'Riyadh',
+    distance_km: 1492,
+    total_stress_pct: 974.17,
+    stress_class: 'Critical'
+  }
+]
+
+==============================================================================
+M8  Largest increases in total water stress, 2000 -> 2023
+change_pp = percentage-point change in total stress.
+------------------------------------------------------------------------------
+[
+  {
+    country: 'Kuwait',
+    stress_2000: 1928.63,
+    stress_2023: 3850.5,
+    change_pp: 1921.87,
+    country_code: 'KWT'
+  },
+  {
+    country: 'Qatar',
+    stress_2000: 199.83,
+    stress_2023: 431.03,
+    change_pp: 231.2,
+    country_code: 'QAT'
+  },
+  {
+    country: 'Libya',
+    stress_2000: 615.43,
+    stress_2023: 817.14,
+    change_pp: 201.71,
+    country_code: 'LBY'
+  },
+  {
+    country: 'Saudi Arabia',
+    stress_2000: 819.76,
+    stress_2023: 974.17,
+    change_pp: 154.41,
+    country_code: 'SAU'
+  },
+  {
+    country: 'Yemen, Rep.',
+    stress_2000: 161.14,
+    stress_2023: 281.48,
+    change_pp: 120.34,
+    country_code: 'YEM'
+  },
+  {
+    country: 'Algeria',
+    stress_2000: 85.83,
+    stress_2023: 144.81,
+    change_pp: 58.98,
+    country_code: 'DZA'
+  },
+  {
+    country: 'North Macedonia',
+    stress_2000: 16.75,
+    stress_2023: 65.88,
+    change_pp: 49.13,
+    country_code: 'MKD'
+  },
+  {
+    country: 'South Africa',
+    stress_2000: 31.87,
+    stress_2023: 67.6,
+    change_pp: 35.73,
+    country_code: 'ZAF'
+  },
+  {
+    country: 'Mali',
+    stress_2000: 7.45,
+    stress_2023: 42.95,
+    change_pp: 35.5,
+    country_code: 'MLI'
+  },
+  {
+    country: 'Tunisia',
+    stress_2000: 64.14,
+    stress_2023: 97.05,
+    change_pp: 32.91,
+    country_code: 'TUN'
+  }
+]
+
+==============================================================================
+M9  Dominant sector among countries above 50% stress (2023)
+Same question as SQL Q6, answered on the document model.
+------------------------------------------------------------------------------
+[
+  {
+    countries: 27,
+    country_codes: [
+      'AFG',
+      'ARM',
+      'AZE',
+      'BRB',
+      'DZA',
+      'EGY',
+      'IND',
+      'IRN',
+      'IRQ',
+      'ISR',
+      'JOR',
+      'KOR',
+      'KWT',
+      'LBY',
+      'LKA',
+      'OMN',
+      'PAK',
+      'SAU',
+      'SDN',
+      'SWZ',
+      'SYR',
+      'TJK',
+      'TKM',
+      'TUN',
+      'UZB',
+      'YEM',
+      'ZAF'
+    ],
+    dominant_sector: 'Agriculture'
+  },
+  {
+    countries: 5,
+    country_codes: [
+      'ARE',
+      'BHR',
+      'CPV',
+      'MKD',
+      'QAT'
+    ],
+    dominant_sector: 'Services & municipal'
+  },
+  {
+    countries: 2,
+    country_codes: [
+      'BEL',
+      'LBN'
+    ],
+    dominant_sector: 'Industry'
+  }
+]
+
+Done: 9 queries (M1-M9). Index and explain() demo: mongodb/indexes.js
