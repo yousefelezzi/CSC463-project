@@ -7,7 +7,7 @@ Query: db.stress.find({"year":2023,"total_stress_pct":{"$gt":75}}).sort({"total_
     nReturned: 23,
     totalKeysExamined: 0,
     totalDocsExamined: 4368,
-    executionTimeMillis: 6
+    executionTimeMillis: 3
   },
   {
     run: '2) after index',
@@ -15,7 +15,7 @@ Query: db.stress.find({"year":2023,"total_stress_pct":{"$gt":75}}).sort({"total_
     nReturned: 23,
     totalKeysExamined: 23,
     totalDocsExamined: 23,
-    executionTimeMillis: 1
+    executionTimeMillis: 7
   }
 ]
 
