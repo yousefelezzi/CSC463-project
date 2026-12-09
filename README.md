@@ -2,7 +2,11 @@
 
 **Guiding question: Which sectors and regions are most at risk of water stress?**
 
-This branch contains Phase 1 (raw data, profiles, a reproducible Python cleaning script, a cleaning log, before/after evidence, and clean CSV/JSON files) and Phase 2 (a PostgreSQL schema, load script, analytical queries and Power BI views in `sql/`) and Phase 3 (a MongoDB document schema, pymongo import, queries and an index demo in `mongodb/`). Phase 4 (`integration/`) links the two stores on `country_code` and compares them. Phase 5 will build the Power BI dashboard.
+This repository is the full project: Phase 1 (raw data, profiles, a reproducible Python cleaning script, a cleaning log, before/after evidence, and clean CSV/JSON files), Phase 2 (PostgreSQL schema, load script, queries and Power BI views in `sql/`), Phase 3 (MongoDB schema, pymongo import, queries and an index demo in `mongodb/`), Phase 4 (`integration/`, which links the two stores on `country_code` and compares them) and Phase 5 (the Power BI dashboard in `powerbi/`). The written report is `report.pdf`, the presentation is `slides.pdf`, and who did what is in `contributions.md`.
+
+**Key result:** the Middle East, North Africa, Afghanistan & Pakistan region is the most at risk (16 of 23 countries at high or critical stress in 2023), and agriculture is the sector that drives stress in 27 of the 34 countries above 50%.
+
+**Team:** Hamza El Hallak, Youssef El Ezzi, Adam Al Dayekh, Ara Dishjekian. Course: CSC463 Introduction to Data Science (Dr. Seifeddine Kadry).
 
 ## Reproduce Phase 1
 
@@ -56,6 +60,10 @@ python integration/combine.py
 
 It joins one PostgreSQL result (World Bank population and renewable water) with one MongoDB result (UN stress, dominant sector and data quality) on `country_code`, and writes `integration/outputs/country_risk.csv` and `region_risk.csv` for Power BI. See [`integration/README.md`](integration/README.md). The 1-page SQL vs MongoDB comparison is [`integration/comparison.md`](integration/comparison.md).
 
+## Open Phase 5 (Power BI)
+
+Requires Power BI Desktop (Windows). Open `powerbi/water_stress_dashboard.pbix`. The report has three pages: Overview, Sectors, and Trends and data trust. The data model uses the three PostgreSQL views (`vw_powerbi_country`, `vw_powerbi_stress`, `vw_powerbi_country_year`) and the two integration CSVs (`integration/outputs/country_risk.csv`, `region_risk.csv`) that carry the MongoDB results. To refresh from PostgreSQL, run Phases 1 to 4 first, then change the data source to your own server in Power BI (Transform data > Data source settings). PDF exports of the dashboard are in `powerbi/` (`water_stress_dashboard.pdf` and one file per page). The Azure map visual does not render in PDF export.
+
 ## Sources and acquisition
 
 The raw files were supplied in the local `water-project.zip` archive and copied without changing their contents. macOS `.DS_Store` and `__MACOSX` files are excluded. The original download time was not recorded. World Bank CSV headers give an update date of **2026-11-11**, which is not a claimed acquisition date. `cleaning/reports/raw_manifest.json` records source file SHA-256 hashes and sizes.
@@ -86,6 +94,10 @@ The **20,016 actual UN records alone** exceed the 10,000-record requirement. Wid
 | `sql/` | Phase 2: `schema.sql`, `load.sql`, `queries.sql`, ER diagram, saved query outputs |
 | `mongodb/` | Phase 3: `schema.md`, `import.py`, `queries.js`, `indexes.js`, saved outputs |
 | `integration/` | Phase 4: `combine.py`, `comparison.md`, combined CSVs for Power BI |
+| `powerbi/` | Phase 5: `water_stress_dashboard.pbix` and PDF exports of the dashboard and each page |
+| `report.pdf` | Written report |
+| `slides.pdf` | Presentation slides |
+| `contributions.md` | Who did what, to be signed by all members |
 
 ## Cleaning decisions
 
@@ -133,7 +145,3 @@ Questions for later phases:
 - Which sectors contribute most to stress in those countries?
 - How do stress patterns vary by region and renewable water availability?
 - Where do missing years or invalid shares limit comparison?
-
-## Assistance disclosure
-
-Codex AI assisted with implementing and documenting the Phase 1 pipeline and validation tests. Claude Code (Anthropic) assisted with checking the repository against the project specification and with fixing cross-platform line endings in the cleaning outputs. **TODO (team): state which AI tools, if any, were used for Phases 2 and 3, and how.** Team members should review the code, explain the cleaning choices, and record their actual contributions before submission. No team membership or signatures are fabricated.
